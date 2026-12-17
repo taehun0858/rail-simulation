@@ -1,0 +1,904 @@
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:22:59 | INFO: Data are loaded, start creating Blender stuff
+22:22:59 | INFO: Blender create Mesh node Hinge_Edge
+22:22:59 | INFO: Blender create Mesh node Lock_Al
+22:22:59 | INFO: Blender create Mesh node Sheet_Steel
+22:22:59 | INFO: Blender create Mesh node Footplate
+22:22:59 | INFO: Blender create Mesh node Footplate.001
+22:22:59 | INFO: Blender create Mesh node Kick_Rubber
+22:22:59 | INFO: Blender create Mesh node RadioSupport_Shell
+22:22:59 | INFO: Blender create Mesh node Spine_Shell
+22:22:59 | INFO: Blender create Mesh node Bolt_Al
+22:22:59 | INFO: Blender create Mesh node Door_Steel
+22:22:59 | INFO: Blender create Mesh node Slot_Edge
+22:22:59 | INFO: Blender create Mesh node Case_Shell
+22:22:59 | INFO: Blender create Mesh node Door_Steel.001
+22:22:59 | INFO: Blender create Mesh node Case_Shell.001
+22:22:59 | INFO: Blender create Mesh node Door_Steel.002
+22:22:59 | INFO: Blender create Mesh node Case_Shell.002
+22:22:59 | INFO: Blender create Mesh node Pad_Rubber
+22:22:59 | INFO: Blender create Mesh node Ridge_ABS
+22:23:00 | INFO: Blender create Mesh node Mount_Steel
+22:23:00 | INFO: Blender create Mesh node Apron_Shell
+22:23:00 | INFO: Blender create Mesh node CenterLip_Steel
+22:23:00 | INFO: Blender create Mesh node Housing_Shell
+22:23:00 | INFO: Blender create Mesh node Back_Edge
+22:23:00 | INFO: Blender create Mesh node Brow_ABS
+22:23:00 | INFO: Blender create Mesh node Divider_Edge
+22:23:00 | INFO: Blender create Mesh node Fascia_Steel
+22:23:00 | INFO: Blender create Mesh node Number
+22:23:00 | INFO: Blender create Mesh node Rail_ABS
+22:23:00 | INFO: Blender create Mesh node Serial_Al
+22:23:00 | INFO: Blender create Mesh node Worktop_Panel
+22:23:00 | INFO: Blender create Mesh node Hub_Al
+22:23:00 | INFO: Blender create Mesh node Inlay_Al
+22:23:00 | INFO: Blender create Mesh node Lens_Glass
+22:23:00 | INFO: Blender create Mesh node Lip_Chrome
+22:23:00 | INFO: Blender create Mesh node Blade_Edge
+22:23:00 | INFO: Blender create Mesh node Recess_Edge
+22:23:00 | INFO: Blender create Mesh node Scale
+22:23:00 | INFO: Blender create Mesh node Seal_Rubber
+22:23:00 | INFO: Blender create Mesh node Tag_Edge
+22:23:00 | INFO: Blender create Mesh node Scale.002
+22:23:00 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:00 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:00 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:00 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:00 | INFO: Blender create Mesh node Scale.004
+22:23:00 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:00 | INFO: Blender create Mesh node Lens_Glass.001
+22:23:00 | INFO: Blender create Mesh node Lip_ABS
+22:23:00 | INFO: Blender create Mesh node Blade_Ivory
+22:23:00 | INFO: Blender create Mesh node Recess_Edge.001
+22:23:00 | INFO: Blender create Mesh node Scale.003
+22:23:00 | INFO: Blender create Mesh node Seal_Rubber.001
+22:23:00 | INFO: Blender create Mesh node Scale.001
+22:23:00 | INFO: Blender create Mesh node Body_Edge
+22:23:00 | INFO: Blender create Mesh node Guard_ABS
+22:23:00 | INFO: Blender create Mesh node Key_Rubber.001
+22:23:00 | INFO: Blender create Mesh node Key_Rubber.002
+22:23:00 | INFO: Blender create Mesh node Rim_Panel
+22:23:00 | INFO: Blender create Mesh node Screen
+22:23:00 | INFO: Blender create Mesh node Enclosure_Shell
+22:23:00 | INFO: Blender create Mesh node Gasket_Edge
+22:23:00 | INFO: Blender create Mesh node Screen.001
+22:23:00 | INFO: Blender create Mesh node Surround_Steel
+22:23:00 | INFO: Blender create Mesh node Cabinet_Shell
+22:23:00 | INFO: Blender create Mesh node Cabinet_Shell.001
+22:23:00 | INFO: Blender create Mesh node Enclosure_Shell.001
+22:23:00 | INFO: Blender create Mesh node Gasket_Edge.001
+22:23:00 | INFO: Blender create Mesh node Screen.002
+22:23:00 | INFO: Blender create Mesh node Surround_Steel.001
+22:23:00 | INFO: Blender create Mesh node Enclosure_Shell.002
+22:23:00 | INFO: Blender create Mesh node Gasket_Edge.002
+22:23:00 | INFO: Blender create Mesh node Screen.003
+22:23:00 | INFO: Blender create Mesh node Surround_Steel.002
+22:23:00 | INFO: Blender create Mesh node Bank_Edge
+22:23:00 | INFO: Blender create Mesh node Bank_Edge.001
+22:23:00 | INFO: Blender create Mesh node Bank_Edge.002
+22:23:00 | INFO: Blender create Mesh node Box_ABS
+22:23:00 | INFO: Blender create Mesh node Base_Edge
+22:23:00 | INFO: Blender create Mesh node Cap_Red.002
+22:23:00 | INFO: Blender create Mesh node Collar_Al
+22:23:00 | INFO: Blender create Mesh node Case_ABS
+22:23:00 | INFO: Blender create Mesh node Emitter_Milk
+22:23:00 | INFO: Blender create Mesh node Emitter_Amber
+22:23:00 | INFO: Blender create Mesh node Emitter_Red
+22:23:00 | INFO: Blender create Mesh node Light_Milk
+22:23:00 | INFO: Blender create Mesh node Cabinet_Shell.002
+22:23:00 | INFO: Blender create Mesh node Cap_Steel
+22:23:00 | INFO: Blender create Mesh node Panel_Panel
+22:23:00 | INFO: Blender create Mesh node Pull_Al
+22:23:00 | INFO: Blender create Mesh node Tray_Edge
+22:23:00 | INFO: Blender create Mesh node Base_Edge.001
+22:23:00 | INFO: Blender create Mesh node Cap_Green.002
+22:23:00 | INFO: Blender create Mesh node Collar_Al.001
+22:23:00 | INFO: Blender create Mesh node Cap_Red.003
+22:23:00 | INFO: Blender create Mesh node Cap_Green.003
+22:23:00 | INFO: Blender create Mesh node Cap_Green.004
+22:23:00 | INFO: Blender create Mesh node Cap_Green.005
+22:23:00 | INFO: Blender create Mesh node Cap_Green.006
+22:23:00 | INFO: Blender create Mesh node Cap_Red.004
+22:23:00 | INFO: Blender create Mesh node Cap_Green.007
+22:23:00 | INFO: Blender create Mesh node Tag_Edge.001
+22:23:00 | INFO: Blender create Mesh node Flange_Al
+22:23:00 | INFO: Blender create Mesh node Grille_ABS
+22:23:00 | INFO: Blender create Mesh node Vent_Rubber
+22:23:00 | INFO: Blender create Mesh node Vent_Rubber.001
+22:23:00 | INFO: Blender create Mesh node Vent_Rubber.002
+22:23:00 | INFO: Blender create Mesh node Vent_Rubber.003
+22:23:00 | INFO: Blender create Mesh node Vent_Rubber.004
+22:23:00 | INFO: Blender create Mesh node Base_Edge.002
+22:23:00 | INFO: Blender create Mesh node Cap_Ivory.003
+22:23:00 | INFO: Blender create Mesh node Collar_Al.002
+22:23:00 | INFO: Blender create Mesh node Cap_Ivory.004
+22:23:00 | INFO: Blender create Mesh node Meter_Edge
+22:23:00 | INFO: Blender create Mesh node Plate_Steel
+22:23:00 | INFO: Blender create Mesh node Port_Rubber
+22:23:00 | INFO: Blender create Mesh node Slit_Edge
+22:23:00 | INFO: Blender create Mesh node Socket_Chrome
+22:23:00 | INFO: Blender create Mesh node Mark_Ivory
+22:23:00 | INFO: Blender create Mesh node Rocker_Steel
+22:23:00 | INFO: Blender create Mesh node Base_ABS
+22:23:00 | INFO: Blender create Mesh node Legend_Al
+22:23:00 | INFO: Blender create Mesh node Well_Rubber
+22:23:00 | INFO: Blender create Mesh node Deck_Al
+22:23:00 | INFO: Blender create Mesh node Housing_Edge
+22:23:00 | INFO: Blender create Mesh node Housing_Al
+22:23:00 | INFO: Blender create Mesh node Housing_Ivory
+22:23:00 | INFO: Blender create Mesh node Housing_Chrome
+22:23:00 | INFO: Blender create Mesh node Arm_Chrome
+22:23:00 | INFO: Blender create Mesh node Drum_Ivory
+22:23:00 | INFO: Blender create Mesh node Grip_Al
+22:23:00 | INFO: Blender create Mesh node Head_Ivory
+22:23:00 | INFO: Blender create Mesh node Notch_ABS
+22:23:00 | INFO: Blender create Mesh node Secondary_Ivory
+22:23:00 | INFO: Blender create Mesh node Lever_ABS
+22:23:00 | INFO: Blender create Mesh node Deck_Steel
+22:23:00 | INFO: Blender create Mesh node Housing_Al.001
+22:23:00 | INFO: Blender create Mesh node Arm_Chrome.001
+22:23:00 | INFO: Blender create Mesh node Ball_ABS
+22:23:00 | INFO: Blender create Mesh node Drum_Chrome
+22:23:00 | INFO: Blender create Mesh node Base_Edge.003
+22:23:00 | INFO: Blender create Mesh node Cap_Ivory.005
+22:23:00 | INFO: Blender create Mesh node Collar_Al.003
+22:23:00 | INFO: Blender create Mesh node Cap_Green.008
+22:23:00 | INFO: Blender create Mesh node Cap_Green.009
+22:23:00 | INFO: Blender create Mesh node Cap_Ivory.006
+22:23:00 | INFO: Blender create Mesh node Cap_Green.010
+22:23:00 | INFO: Blender create Mesh node Base_Edge.004
+22:23:00 | INFO: Blender create Mesh node Cap_Ivory.007
+22:23:00 | INFO: Blender create Mesh node Collar_Al.004
+22:23:00 | INFO: Blender create Mesh node Knob_ABS.001
+22:23:00 | INFO: Blender create Mesh node Pointer_Milk
+22:23:00 | INFO: Blender create Mesh node Seat_Al
+22:23:00 | INFO: Blender create Mesh node Nut_Chrome
+22:23:00 | INFO: Blender create Mesh node Knob_ABS
+22:23:00 | INFO: Blender create Mesh node Stem_Al
+22:23:00 | INFO: Blender create Mesh node Plate_Steel.001
+22:23:00 | INFO: Blender create Mesh node Boss_Al
+22:23:00 | INFO: Blender create Mesh node Mount_Steel.001
+22:23:00 | INFO: Blender create Mesh node Cap_Al
+22:23:00 | INFO: Blender create Mesh node Lever_Chrome
+22:23:00 | INFO: Blender create Mesh node Badge_Ivory
+22:23:00 | INFO: Blender create Mesh node Case_Shell.003
+22:23:00 | INFO: Blender create Mesh node Cradle_Rubber
+22:23:00 | INFO: Blender create Mesh node Cup_ABS
+22:23:00 | INFO: Blender create Mesh node Grip_ABS
+22:23:00 | INFO: Blender create Mesh node Neck_ABS
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.001
+22:23:00 | INFO: Blender create Mesh node Socket_ABS
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.008
+22:23:00 | INFO: Blender create Mesh node Cap_Amber.003
+22:23:00 | INFO: Blender create Mesh node Cap_Amber.004
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.002
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.003
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.004
+22:23:00 | INFO: Blender create Mesh node Cap_Amber.001
+22:23:00 | INFO: Blender create Mesh node Cap_Amber.002
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.005
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.006
+22:23:00 | INFO: Blender create Mesh node Cap_Milk.007
+22:23:00 | INFO: Blender create Mesh node Plate_Steel.002
+22:23:00 | INFO: Blender create Mesh node Coil
+22:23:00 | INFO: glTF import finished in 0.76s
+SUCCESS cockpit 1.2013700229374393e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:00 | INFO: Data are loaded, start creating Blender stuff
+22:23:00 | INFO: Blender create Mesh node Hinge_Edge
+22:23:00 | INFO: Blender create Mesh node Lock_Al
+22:23:00 | INFO: Blender create Mesh node Sheet_Steel
+22:23:00 | INFO: Blender create Mesh node Footplate
+22:23:00 | INFO: Blender create Mesh node Footplate.001
+22:23:01 | INFO: Blender create Mesh node Kick_Rubber
+22:23:01 | INFO: Blender create Mesh node RadioSupport_Shell
+22:23:01 | INFO: Blender create Mesh node Spine_Shell
+22:23:01 | INFO: Blender create Mesh node Bolt_Al
+22:23:01 | INFO: Blender create Mesh node Door_Steel
+22:23:01 | INFO: Blender create Mesh node Slot_Edge
+22:23:01 | INFO: Blender create Mesh node Case_Shell
+22:23:01 | INFO: Blender create Mesh node Door_Steel.001
+22:23:01 | INFO: Blender create Mesh node Case_Shell.001
+22:23:01 | INFO: Blender create Mesh node Door_Steel.002
+22:23:01 | INFO: Blender create Mesh node Case_Shell.002
+22:23:01 | INFO: Blender create Mesh node Pad_Rubber
+22:23:01 | INFO: Blender create Mesh node Ridge_ABS
+22:23:01 | INFO: Blender create Mesh node Mount_Steel
+22:23:01 | INFO: Blender create Mesh node Apron_Shell
+22:23:01 | INFO: Blender create Mesh node CenterLip_Steel
+22:23:01 | INFO: Blender create Mesh node Housing_Shell
+22:23:01 | INFO: Blender create Mesh node Back_Edge
+22:23:01 | INFO: Blender create Mesh node Brow_ABS
+22:23:01 | INFO: Blender create Mesh node Divider_Edge
+22:23:01 | INFO: Blender create Mesh node Fascia_Steel
+22:23:01 | INFO: Blender create Mesh node Number
+22:23:01 | INFO: Blender create Mesh node Rail_ABS
+22:23:01 | INFO: Blender create Mesh node Serial_Al
+22:23:01 | INFO: Blender create Mesh node Worktop_Panel
+22:23:01 | INFO: Blender create Mesh node Hub_Al
+22:23:01 | INFO: Blender create Mesh node Inlay_Al
+22:23:01 | INFO: Blender create Mesh node Lens_Glass
+22:23:01 | INFO: Blender create Mesh node Lip_Chrome
+22:23:01 | INFO: Blender create Mesh node Blade_Edge
+22:23:01 | INFO: Blender create Mesh node Recess_Edge
+22:23:01 | INFO: Blender create Mesh node Scale
+22:23:01 | INFO: Blender create Mesh node Seal_Rubber
+22:23:01 | INFO: Blender create Mesh node Tag_Edge
+22:23:01 | INFO: Blender create Mesh node Scale.002
+22:23:01 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:01 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:01 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:01 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:01 | INFO: Blender create Mesh node Scale.004
+22:23:01 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:01 | INFO: Blender create Mesh node Lens_Glass.001
+22:23:01 | INFO: Blender create Mesh node Lip_ABS
+22:23:01 | INFO: Blender create Mesh node Blade_Ivory
+22:23:01 | INFO: Blender create Mesh node Recess_Edge.001
+22:23:01 | INFO: Blender create Mesh node Scale.003
+22:23:01 | INFO: Blender create Mesh node Seal_Rubber.001
+22:23:01 | INFO: Blender create Mesh node Scale.001
+22:23:01 | INFO: Blender create Mesh node Body_Edge
+22:23:01 | INFO: Blender create Mesh node Guard_ABS
+22:23:01 | INFO: Blender create Mesh node Key_Rubber.001
+22:23:01 | INFO: Blender create Mesh node Key_Rubber.002
+22:23:01 | INFO: Blender create Mesh node Rim_Panel
+22:23:01 | INFO: Blender create Mesh node Screen
+22:23:01 | INFO: Blender create Mesh node Enclosure_Shell
+22:23:01 | INFO: Blender create Mesh node Gasket_Edge
+22:23:01 | INFO: Blender create Mesh node Screen.001
+22:23:01 | INFO: Blender create Mesh node Surround_Steel
+22:23:01 | INFO: Blender create Mesh node Bank_Edge
+22:23:01 | INFO: Blender create Mesh node Bank_Edge.001
+22:23:01 | INFO: Blender create Mesh node Bank_Edge.002
+22:23:01 | INFO: Blender create Mesh node Box_ABS
+22:23:01 | INFO: Blender create Mesh node Base_Edge
+22:23:01 | INFO: Blender create Mesh node Cap_Red.002
+22:23:01 | INFO: Blender create Mesh node Collar_Al
+22:23:01 | INFO: Blender create Mesh node Case_ABS
+22:23:01 | INFO: Blender create Mesh node Emitter_Milk
+22:23:01 | INFO: Blender create Mesh node Emitter_Amber
+22:23:01 | INFO: Blender create Mesh node Emitter_Red
+22:23:01 | INFO: Blender create Mesh node Light_Milk
+22:23:01 | INFO: Blender create Mesh node Cabinet_Shell.002
+22:23:01 | INFO: Blender create Mesh node Cap_Steel
+22:23:01 | INFO: Blender create Mesh node Panel_Panel
+22:23:01 | INFO: Blender create Mesh node Pull_Al
+22:23:01 | INFO: Blender create Mesh node Tray_Edge
+22:23:01 | INFO: Blender create Mesh node Base_Edge.001
+22:23:01 | INFO: Blender create Mesh node Cap_Green.002
+22:23:01 | INFO: Blender create Mesh node Collar_Al.001
+22:23:01 | INFO: Blender create Mesh node Cap_Red.003
+22:23:01 | INFO: Blender create Mesh node Cap_Green.003
+22:23:01 | INFO: Blender create Mesh node Cap_Green.004
+22:23:01 | INFO: Blender create Mesh node Cap_Green.005
+22:23:01 | INFO: Blender create Mesh node Cap_Green.006
+22:23:01 | INFO: Blender create Mesh node Cap_Red.004
+22:23:01 | INFO: Blender create Mesh node Cap_Green.007
+22:23:01 | INFO: Blender create Mesh node Tag_Edge.001
+22:23:01 | INFO: Blender create Mesh node Flange_Al
+22:23:01 | INFO: Blender create Mesh node Grille_ABS
+22:23:01 | INFO: Blender create Mesh node Vent_Rubber
+22:23:01 | INFO: Blender create Mesh node Vent_Rubber.001
+22:23:01 | INFO: Blender create Mesh node Vent_Rubber.002
+22:23:01 | INFO: Blender create Mesh node Vent_Rubber.003
+22:23:01 | INFO: Blender create Mesh node Vent_Rubber.004
+22:23:01 | INFO: Blender create Mesh node Base_Edge.002
+22:23:01 | INFO: Blender create Mesh node Cap_Ivory.003
+22:23:01 | INFO: Blender create Mesh node Collar_Al.002
+22:23:01 | INFO: Blender create Mesh node Cap_Ivory.004
+22:23:01 | INFO: Blender create Mesh node Meter_Edge
+22:23:01 | INFO: Blender create Mesh node Plate_Steel
+22:23:01 | INFO: Blender create Mesh node Port_Rubber
+22:23:01 | INFO: Blender create Mesh node Slit_Edge
+22:23:01 | INFO: Blender create Mesh node Socket_Chrome
+22:23:01 | INFO: Blender create Mesh node Mark_Ivory
+22:23:01 | INFO: Blender create Mesh node Rocker_Steel
+22:23:01 | INFO: Blender create Mesh node Base_ABS
+22:23:01 | INFO: Blender create Mesh node Legend_Al
+22:23:01 | INFO: Blender create Mesh node Well_Rubber
+22:23:01 | INFO: Blender create Mesh node Deck_Al
+22:23:01 | INFO: Blender create Mesh node Housing_Edge
+22:23:01 | INFO: Blender create Mesh node Housing_Al
+22:23:01 | INFO: Blender create Mesh node Housing_Ivory
+22:23:01 | INFO: Blender create Mesh node Housing_Chrome
+22:23:01 | INFO: Blender create Mesh node Arm_Chrome
+22:23:01 | INFO: Blender create Mesh node Drum_Ivory
+22:23:01 | INFO: Blender create Mesh node Grip_Al
+22:23:01 | INFO: Blender create Mesh node Head_Ivory
+22:23:01 | INFO: Blender create Mesh node Notch_ABS
+22:23:01 | INFO: Blender create Mesh node Secondary_Ivory
+22:23:01 | INFO: Blender create Mesh node Lever_ABS
+22:23:01 | INFO: Blender create Mesh node Deck_Steel
+22:23:01 | INFO: Blender create Mesh node Housing_Al.001
+22:23:01 | INFO: Blender create Mesh node Arm_Chrome.001
+22:23:01 | INFO: Blender create Mesh node Ball_ABS
+22:23:01 | INFO: Blender create Mesh node Drum_Chrome
+22:23:01 | INFO: Blender create Mesh node Base_Edge.003
+22:23:01 | INFO: Blender create Mesh node Cap_Ivory.005
+22:23:01 | INFO: Blender create Mesh node Collar_Al.003
+22:23:01 | INFO: Blender create Mesh node Cap_Green.008
+22:23:01 | INFO: Blender create Mesh node Cap_Green.009
+22:23:01 | INFO: Blender create Mesh node Cap_Ivory.006
+22:23:01 | INFO: Blender create Mesh node Cap_Green.010
+22:23:01 | INFO: Blender create Mesh node Base_Edge.004
+22:23:01 | INFO: Blender create Mesh node Cap_Ivory.007
+22:23:01 | INFO: Blender create Mesh node Collar_Al.004
+22:23:01 | INFO: Blender create Mesh node Knob_ABS.001
+22:23:01 | INFO: Blender create Mesh node Pointer_Milk
+22:23:01 | INFO: Blender create Mesh node Seat_Al
+22:23:01 | INFO: Blender create Mesh node Nut_Chrome
+22:23:01 | INFO: Blender create Mesh node Knob_ABS
+22:23:01 | INFO: Blender create Mesh node Stem_Al
+22:23:01 | INFO: Blender create Mesh node Plate_Steel.001
+22:23:01 | INFO: Blender create Mesh node Boss_Al
+22:23:01 | INFO: Blender create Mesh node Mount_Steel.001
+22:23:01 | INFO: Blender create Mesh node Cap_Al
+22:23:01 | INFO: Blender create Mesh node Lever_Chrome
+22:23:01 | INFO: Blender create Mesh node Badge_Ivory
+22:23:01 | INFO: Blender create Mesh node Case_Shell.003
+22:23:01 | INFO: Blender create Mesh node Cradle_Rubber
+22:23:01 | INFO: Blender create Mesh node Cup_ABS
+22:23:01 | INFO: Blender create Mesh node Grip_ABS
+22:23:01 | INFO: Blender create Mesh node Neck_ABS
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.001
+22:23:01 | INFO: Blender create Mesh node Socket_ABS
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.008
+22:23:01 | INFO: Blender create Mesh node Cap_Amber.003
+22:23:01 | INFO: Blender create Mesh node Cap_Amber.004
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.002
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.003
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.004
+22:23:01 | INFO: Blender create Mesh node Cap_Amber.001
+22:23:01 | INFO: Blender create Mesh node Cap_Amber.002
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.005
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.006
+22:23:01 | INFO: Blender create Mesh node Cap_Milk.007
+22:23:01 | INFO: Blender create Mesh node Plate_Steel.002
+22:23:01 | INFO: Blender create Mesh node Coil
+22:23:01 | INFO: glTF import finished in 0.78s
+SUCCESS desk_only 1.2013700229374393e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node Hinge_Edge
+22:23:02 | INFO: Blender create Mesh node Lock_Al
+22:23:02 | INFO: Blender create Mesh node Sheet_Steel
+22:23:02 | INFO: Blender create Mesh node Footplate
+22:23:02 | INFO: Blender create Mesh node Footplate.001
+22:23:02 | INFO: Blender create Mesh node Kick_Rubber
+22:23:02 | INFO: Blender create Mesh node RadioSupport_Shell
+22:23:02 | INFO: Blender create Mesh node Spine_Shell
+22:23:02 | INFO: Blender create Mesh node Bolt_Al
+22:23:02 | INFO: Blender create Mesh node Door_Steel
+22:23:02 | INFO: Blender create Mesh node Slot_Edge
+22:23:02 | INFO: Blender create Mesh node Case_Shell
+22:23:02 | INFO: Blender create Mesh node Door_Steel.001
+22:23:02 | INFO: Blender create Mesh node Case_Shell.001
+22:23:02 | INFO: Blender create Mesh node Door_Steel.002
+22:23:02 | INFO: Blender create Mesh node Case_Shell.002
+22:23:02 | INFO: glTF import finished in 0.07s
+SUCCESS frame 5.960464477539063e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node Apron_Shell
+22:23:02 | INFO: Blender create Mesh node CenterLip_Steel
+22:23:02 | INFO: Blender create Mesh node Housing_Shell
+22:23:02 | INFO: Blender create Mesh node Back_Edge
+22:23:02 | INFO: Blender create Mesh node Brow_ABS
+22:23:02 | INFO: Blender create Mesh node Divider_Edge
+22:23:02 | INFO: Blender create Mesh node Fascia_Steel
+22:23:02 | INFO: Blender create Mesh node Number
+22:23:02 | INFO: Blender create Mesh node Bolt_Al
+22:23:02 | INFO: Blender create Mesh node Slot_Edge
+22:23:02 | INFO: Blender create Mesh node Rail_ABS
+22:23:02 | INFO: Blender create Mesh node Serial_Al
+22:23:02 | INFO: Blender create Mesh node Worktop_Panel
+22:23:02 | INFO: Blender create Mesh node Hub_Al
+22:23:02 | INFO: Blender create Mesh node Inlay_Al
+22:23:02 | INFO: Blender create Mesh node Lens_Glass
+22:23:02 | INFO: Blender create Mesh node Lip_Chrome
+22:23:02 | INFO: Blender create Mesh node Blade_Edge
+22:23:02 | INFO: Blender create Mesh node Recess_Edge
+22:23:02 | INFO: Blender create Mesh node Scale
+22:23:02 | INFO: Blender create Mesh node Seal_Rubber
+22:23:02 | INFO: Blender create Mesh node Tag_Edge
+22:23:02 | INFO: Blender create Mesh node Scale.002
+22:23:02 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:02 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:02 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:02 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:02 | INFO: Blender create Mesh node Scale.004
+22:23:02 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:02 | INFO: Blender create Mesh node Lens_Glass.001
+22:23:02 | INFO: Blender create Mesh node Lip_ABS
+22:23:02 | INFO: Blender create Mesh node Blade_Ivory
+22:23:02 | INFO: Blender create Mesh node Recess_Edge.001
+22:23:02 | INFO: Blender create Mesh node Scale.003
+22:23:02 | INFO: Blender create Mesh node Seal_Rubber.001
+22:23:02 | INFO: Blender create Mesh node Scale.001
+22:23:02 | INFO: Blender create Mesh node Body_Edge
+22:23:02 | INFO: Blender create Mesh node Guard_ABS
+22:23:02 | INFO: Blender create Mesh node Key_Rubber.001
+22:23:02 | INFO: Blender create Mesh node Key_Rubber.002
+22:23:02 | INFO: Blender create Mesh node Rim_Panel
+22:23:02 | INFO: Blender create Mesh node Screen
+22:23:02 | INFO: Blender create Mesh node Enclosure_Shell
+22:23:02 | INFO: Blender create Mesh node Gasket_Edge
+22:23:02 | INFO: Blender create Mesh node Screen.001
+22:23:02 | INFO: Blender create Mesh node Surround_Steel
+22:23:02 | INFO: Blender create Mesh node Bank_Edge
+22:23:02 | INFO: Blender create Mesh node Bank_Edge.001
+22:23:02 | INFO: Blender create Mesh node Bank_Edge.002
+22:23:02 | INFO: Blender create Mesh node Box_ABS
+22:23:02 | INFO: Blender create Mesh node Base_Edge
+22:23:02 | INFO: Blender create Mesh node Cap_Red.002
+22:23:02 | INFO: Blender create Mesh node Collar_Al
+22:23:02 | INFO: Blender create Mesh node Case_ABS
+22:23:02 | INFO: Blender create Mesh node Emitter_Milk
+22:23:02 | INFO: Blender create Mesh node Emitter_Amber
+22:23:02 | INFO: Blender create Mesh node Emitter_Red
+22:23:02 | INFO: Blender create Mesh node Light_Milk
+22:23:02 | INFO: Blender create Mesh node Deck_Al
+22:23:02 | INFO: Blender create Mesh node Housing_Edge
+22:23:02 | INFO: Blender create Mesh node Housing_Al
+22:23:02 | INFO: Blender create Mesh node Housing_Ivory
+22:23:02 | INFO: Blender create Mesh node Housing_Chrome
+22:23:02 | INFO: Blender create Mesh node Arm_Chrome
+22:23:02 | INFO: Blender create Mesh node Drum_Ivory
+22:23:02 | INFO: Blender create Mesh node Grip_Al
+22:23:02 | INFO: Blender create Mesh node Head_Ivory
+22:23:02 | INFO: Blender create Mesh node Notch_ABS
+22:23:02 | INFO: Blender create Mesh node Secondary_Ivory
+22:23:02 | INFO: Blender create Mesh node Lever_ABS
+22:23:02 | INFO: Blender create Mesh node Deck_Steel
+22:23:02 | INFO: Blender create Mesh node Housing_Al.001
+22:23:02 | INFO: Blender create Mesh node Arm_Chrome.001
+22:23:02 | INFO: Blender create Mesh node Ball_ABS
+22:23:02 | INFO: Blender create Mesh node Drum_Chrome
+22:23:02 | INFO: Blender create Mesh node Base_Edge.003
+22:23:02 | INFO: Blender create Mesh node Cap_Ivory.005
+22:23:02 | INFO: Blender create Mesh node Collar_Al.003
+22:23:02 | INFO: Blender create Mesh node Cap_Green.008
+22:23:02 | INFO: Blender create Mesh node Cap_Green.009
+22:23:02 | INFO: Blender create Mesh node Cap_Ivory.006
+22:23:02 | INFO: Blender create Mesh node Base_Edge.001
+22:23:02 | INFO: Blender create Mesh node Cap_Green.010
+22:23:02 | INFO: Blender create Mesh node Collar_Al.001
+22:23:02 | INFO: Blender create Mesh node Base_Edge.004
+22:23:02 | INFO: Blender create Mesh node Cap_Ivory.007
+22:23:02 | INFO: Blender create Mesh node Collar_Al.004
+22:23:02 | INFO: Blender create Mesh node Knob_ABS.001
+22:23:02 | INFO: Blender create Mesh node Pointer_Milk
+22:23:02 | INFO: Blender create Mesh node Seat_Al
+22:23:02 | INFO: Blender create Mesh node Nut_Chrome
+22:23:02 | INFO: Blender create Mesh node Knob_ABS
+22:23:02 | INFO: Blender create Mesh node Stem_Al
+22:23:02 | INFO: Blender create Mesh node Plate_Steel.001
+22:23:02 | INFO: glTF import finished in 0.38s
+SUCCESS console 1.2013700229374393e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:02 | INFO: Data are loaded, start creating Blender stuff
+22:23:02 | INFO: Blender create Mesh node Cabinet_Shell.002
+22:23:02 | INFO: Blender create Mesh node Cap_Steel
+22:23:02 | INFO: Blender create Mesh node Bolt_Al
+22:23:02 | INFO: Blender create Mesh node Panel_Panel
+22:23:02 | INFO: Blender create Mesh node Slot_Edge
+22:23:02 | INFO: Blender create Mesh node Pull_Al
+22:23:02 | INFO: Blender create Mesh node Tray_Edge
+22:23:02 | INFO: Blender create Mesh node Base_Edge.001
+22:23:02 | INFO: Blender create Mesh node Cap_Green.002
+22:23:02 | INFO: Blender create Mesh node Collar_Al.001
+22:23:02 | INFO: Blender create Mesh node Cap_Red.003
+22:23:02 | INFO: Blender create Mesh node Cap_Green.003
+22:23:02 | INFO: Blender create Mesh node Cap_Green.004
+22:23:02 | INFO: Blender create Mesh node Cap_Green.005
+22:23:02 | INFO: Blender create Mesh node Cap_Green.006
+22:23:02 | INFO: Blender create Mesh node Cap_Red.004
+22:23:02 | INFO: Blender create Mesh node Cap_Green.007
+22:23:02 | INFO: Blender create Mesh node Tag_Edge.001
+22:23:03 | INFO: Blender create Mesh node Flange_Al
+22:23:03 | INFO: Blender create Mesh node Grille_ABS
+22:23:03 | INFO: Blender create Mesh node Vent_Rubber
+22:23:03 | INFO: Blender create Mesh node Vent_Rubber.001
+22:23:03 | INFO: Blender create Mesh node Vent_Rubber.002
+22:23:03 | INFO: Blender create Mesh node Vent_Rubber.003
+22:23:03 | INFO: Blender create Mesh node Vent_Rubber.004
+22:23:03 | INFO: Blender create Mesh node Base_Edge.002
+22:23:03 | INFO: Blender create Mesh node Cap_Ivory.003
+22:23:03 | INFO: Blender create Mesh node Collar_Al.002
+22:23:03 | INFO: Blender create Mesh node Cap_Ivory.004
+22:23:03 | INFO: Blender create Mesh node Meter_Edge
+22:23:03 | INFO: Blender create Mesh node Plate_Steel
+22:23:03 | INFO: Blender create Mesh node Port_Rubber
+22:23:03 | INFO: Blender create Mesh node Slit_Edge
+22:23:03 | INFO: Blender create Mesh node Socket_Chrome
+22:23:03 | INFO: Blender create Mesh node Mark_Ivory
+22:23:03 | INFO: Blender create Mesh node Rocker_Steel
+22:23:03 | INFO: Blender create Mesh node Base_ABS
+22:23:03 | INFO: Blender create Mesh node Legend_Al
+22:23:03 | INFO: Blender create Mesh node Well_Rubber
+22:23:03 | INFO: Blender create Mesh node Boss_Al
+22:23:03 | INFO: Blender create Mesh node Mount_Steel.001
+22:23:03 | INFO: Blender create Mesh node Cap_Al
+22:23:03 | INFO: Blender create Mesh node Lever_Chrome
+22:23:03 | INFO: glTF import finished in 0.18s
+SUCCESS breaker_panel 6.143906154658885e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:03 | INFO: Data are loaded, start creating Blender stuff
+22:23:03 | INFO: Blender create Mesh node Bolt_Al
+22:23:03 | INFO: Blender create Mesh node Deck_Steel
+22:23:03 | INFO: Blender create Mesh node Housing_Edge
+22:23:03 | INFO: Blender create Mesh node Housing_Al
+22:23:03 | INFO: Blender create Mesh node Housing_Al.001
+22:23:03 | INFO: Blender create Mesh node Housing_Chrome
+22:23:03 | INFO: Blender create Mesh node Arm_Chrome.001
+22:23:03 | INFO: Blender create Mesh node Ball_ABS
+22:23:03 | INFO: Blender create Mesh node Drum_Chrome
+22:23:03 | INFO: Blender create Mesh node Slot_Edge
+22:23:03 | INFO: glTF import finished in 0.04s
+SUCCESS brake_handle 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:03 | INFO: Data are loaded, start creating Blender stuff
+22:23:03 | INFO: Blender create Mesh node Bolt_Al
+22:23:03 | INFO: Blender create Mesh node Deck_Al
+22:23:03 | INFO: Blender create Mesh node Housing_Edge
+22:23:03 | INFO: Blender create Mesh node Housing_Al
+22:23:03 | INFO: Blender create Mesh node Housing_Ivory
+22:23:03 | INFO: Blender create Mesh node Housing_Chrome
+22:23:03 | INFO: Blender create Mesh node Arm_Chrome
+22:23:03 | INFO: Blender create Mesh node Drum_Ivory
+22:23:03 | INFO: Blender create Mesh node Grip_Al
+22:23:03 | INFO: Blender create Mesh node Head_Ivory
+22:23:03 | INFO: Blender create Mesh node Notch_ABS
+22:23:03 | INFO: Blender create Mesh node Secondary_Ivory
+22:23:03 | INFO: Blender create Mesh node Lever_ABS
+22:23:03 | INFO: Blender create Mesh node Slot_Edge
+22:23:03 | INFO: glTF import finished in 0.06s
+SUCCESS power_handle 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:03 | INFO: Data are loaded, start creating Blender stuff
+22:23:03 | INFO: Blender create Mesh node Hub_Al
+22:23:03 | INFO: Blender create Mesh node Inlay_Al
+22:23:03 | INFO: Blender create Mesh node Lens_Glass
+22:23:03 | INFO: Blender create Mesh node Lip_Chrome
+22:23:03 | INFO: Blender create Mesh node Blade_Edge
+22:23:03 | INFO: Blender create Mesh node Recess_Edge
+22:23:03 | INFO: Blender create Mesh node Scale
+22:23:03 | INFO: Blender create Mesh node Seal_Rubber
+22:23:03 | INFO: Blender create Mesh node Tag_Edge
+22:23:03 | INFO: Blender create Mesh node Scale.002
+22:23:03 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:03 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:03 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:03 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:03 | INFO: Blender create Mesh node Scale.004
+22:23:03 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:03 | INFO: Blender create Mesh node Lens_Glass.001
+22:23:03 | INFO: Blender create Mesh node Lip_ABS
+22:23:03 | INFO: Blender create Mesh node Blade_Ivory
+22:23:03 | INFO: Blender create Mesh node Recess_Edge.001
+22:23:03 | INFO: Blender create Mesh node Scale.003
+22:23:03 | INFO: Blender create Mesh node Seal_Rubber.001
+22:23:03 | INFO: Blender create Mesh node Scale.001
+22:23:03 | INFO: glTF import finished in 0.10s
+SUCCESS gauges 1.1944189326376765e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:04 | INFO: Data are loaded, start creating Blender stuff
+22:23:04 | INFO: Blender create Mesh node Base_Edge.001
+22:23:04 | INFO: Blender create Mesh node Cap_Green.002
+22:23:04 | INFO: Blender create Mesh node Collar_Al.001
+22:23:04 | INFO: Blender create Mesh node Cap_Red.003
+22:23:04 | INFO: Blender create Mesh node Cap_Green.003
+22:23:04 | INFO: Blender create Mesh node Cap_Green.004
+22:23:04 | INFO: Blender create Mesh node Cap_Green.005
+22:23:04 | INFO: Blender create Mesh node Cap_Green.006
+22:23:04 | INFO: Blender create Mesh node Cap_Red.004
+22:23:04 | INFO: Blender create Mesh node Cap_Green.007
+22:23:04 | INFO: Blender create Mesh node Tag_Edge.001
+22:23:04 | INFO: Blender create Mesh node Base_Edge.003
+22:23:04 | INFO: Blender create Mesh node Cap_Ivory.005
+22:23:04 | INFO: Blender create Mesh node Collar_Al.003
+22:23:04 | INFO: Blender create Mesh node Cap_Green.008
+22:23:04 | INFO: Blender create Mesh node Cap_Green.009
+22:23:04 | INFO: Blender create Mesh node Cap_Ivory.006
+22:23:04 | INFO: Blender create Mesh node Cap_Green.010
+22:23:04 | INFO: Blender create Mesh node Base_Edge.004
+22:23:04 | INFO: Blender create Mesh node Cap_Ivory.007
+22:23:04 | INFO: Blender create Mesh node Collar_Al.004
+22:23:04 | INFO: Blender create Mesh node Knob_ABS.001
+22:23:04 | INFO: Blender create Mesh node Pointer_Milk
+22:23:04 | INFO: Blender create Mesh node Seat_Al
+22:23:04 | INFO: Blender create Mesh node Bolt_Al
+22:23:04 | INFO: Blender create Mesh node Nut_Chrome
+22:23:04 | INFO: Blender create Mesh node Knob_ABS
+22:23:04 | INFO: Blender create Mesh node Stem_Al
+22:23:04 | INFO: Blender create Mesh node Plate_Steel.001
+22:23:04 | INFO: Blender create Mesh node Slot_Edge
+22:23:04 | INFO: Blender create Mesh node Boss_Al
+22:23:04 | INFO: Blender create Mesh node Mount_Steel.001
+22:23:04 | INFO: Blender create Mesh node Cap_Al
+22:23:04 | INFO: Blender create Mesh node Lever_Chrome
+22:23:04 | INFO: glTF import finished in 0.18s
+SUCCESS switches 7.028863677424642e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:04 | INFO: Data are loaded, start creating Blender stuff
+22:23:04 | INFO: Blender create Mesh node Bank_Edge
+22:23:04 | INFO: Blender create Mesh node Bank_Edge.001
+22:23:04 | INFO: Blender create Mesh node Bank_Edge.002
+22:23:04 | INFO: Blender create Mesh node Box_ABS
+22:23:04 | INFO: Blender create Mesh node Base_Edge
+22:23:04 | INFO: Blender create Mesh node Cap_Red.002
+22:23:04 | INFO: Blender create Mesh node Collar_Al
+22:23:04 | INFO: Blender create Mesh node Case_ABS
+22:23:04 | INFO: Blender create Mesh node Emitter_Milk
+22:23:04 | INFO: Blender create Mesh node Emitter_Amber
+22:23:04 | INFO: Blender create Mesh node Emitter_Red
+22:23:04 | INFO: Blender create Mesh node Light_Milk
+22:23:04 | INFO: glTF import finished in 0.06s
+SUCCESS lamps 1.2013700229374393e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:04 | INFO: Data are loaded, start creating Blender stuff
+22:23:04 | INFO: Blender create Mesh node Body_Edge
+22:23:04 | INFO: Blender create Mesh node Guard_ABS
+22:23:04 | INFO: Blender create Mesh node Key_Rubber.001
+22:23:04 | INFO: Blender create Mesh node Key_Rubber.002
+22:23:04 | INFO: Blender create Mesh node Rim_Panel
+22:23:04 | INFO: Blender create Mesh node Screen
+22:23:04 | INFO: glTF import finished in 0.03s
+SUCCESS adu 1.1920928955078125e-07
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:04 | INFO: Data are loaded, start creating Blender stuff
+22:23:04 | INFO: Blender create Mesh node Bolt_Al
+22:23:04 | INFO: Blender create Mesh node Enclosure_Shell
+22:23:04 | INFO: Blender create Mesh node Gasket_Edge
+22:23:04 | INFO: Blender create Mesh node Screen.001
+22:23:04 | INFO: Blender create Mesh node Slot_Edge
+22:23:04 | INFO: Blender create Mesh node Surround_Steel
+22:23:05 | INFO: glTF import finished in 0.02s
+SUCCESS monitor 5.972094663188382e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:05 | INFO: Data are loaded, start creating Blender stuff
+22:23:05 | INFO: Blender create Mesh node Bolt_Al
+22:23:05 | INFO: Blender create Mesh node Enclosure_Shell.001
+22:23:05 | INFO: Blender create Mesh node Gasket_Edge.001
+22:23:05 | INFO: Blender create Mesh node Screen.002
+22:23:05 | INFO: Blender create Mesh node Slot_Edge
+22:23:05 | INFO: Blender create Mesh node Surround_Steel.001
+22:23:05 | INFO: glTF import finished in 0.02s
+SUCCESS aux_monitor 2.9802322387695312e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:05 | INFO: Data are loaded, start creating Blender stuff
+22:23:05 | INFO: Blender create Mesh node Badge_Ivory
+22:23:05 | INFO: Blender create Mesh node Bolt_Al
+22:23:05 | INFO: Blender create Mesh node Case_Shell.003
+22:23:05 | INFO: Blender create Mesh node Cradle_Rubber
+22:23:05 | INFO: Blender create Mesh node Cup_ABS
+22:23:05 | INFO: Blender create Mesh node Grip_ABS
+22:23:05 | INFO: Blender create Mesh node Neck_ABS
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.001
+22:23:05 | INFO: Blender create Mesh node Socket_ABS
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.008
+22:23:05 | INFO: Blender create Mesh node Cap_Amber.003
+22:23:05 | INFO: Blender create Mesh node Cap_Amber.004
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.002
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.003
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.004
+22:23:05 | INFO: Blender create Mesh node Cap_Amber.001
+22:23:05 | INFO: Blender create Mesh node Cap_Amber.002
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.005
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.006
+22:23:05 | INFO: Blender create Mesh node Cap_Milk.007
+22:23:05 | INFO: Blender create Mesh node Plate_Steel.002
+22:23:05 | INFO: Blender create Mesh node Slot_Edge
+22:23:05 | INFO: Blender create Mesh node Coil
+22:23:05 | INFO: glTF import finished in 0.11s
+SUCCESS radio 8.429369702178807e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:05 | INFO: Data are loaded, start creating Blender stuff
+22:23:05 | INFO: Blender create Mesh node Flange_Al
+22:23:05 | INFO: Blender create Mesh node Grille_ABS
+22:23:05 | INFO: Blender create Mesh node Vent_Rubber
+22:23:05 | INFO: Blender create Mesh node Vent_Rubber.001
+22:23:05 | INFO: Blender create Mesh node Vent_Rubber.002
+22:23:05 | INFO: Blender create Mesh node Vent_Rubber.003
+22:23:05 | INFO: Blender create Mesh node Vent_Rubber.004
+22:23:05 | INFO: glTF import finished in 0.03s
+SUCCESS buzzer 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:06 | INFO: Data are loaded, start creating Blender stuff
+22:23:06 | INFO: Blender create Mesh node Mark_Ivory
+22:23:06 | INFO: Blender create Mesh node Rocker_Steel
+22:23:06 | INFO: Blender create Mesh node Base_ABS
+22:23:06 | INFO: Blender create Mesh node Legend_Al
+22:23:06 | INFO: Blender create Mesh node Well_Rubber
+22:23:06 | INFO: glTF import finished in 0.08s
+SUCCESS breakers 4.2146848510894035e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:06 | INFO: Data are loaded, start creating Blender stuff
+22:23:06 | INFO: Blender create Mesh node Bolt_Al
+22:23:06 | INFO: Blender create Mesh node Base_Edge.002
+22:23:06 | INFO: Blender create Mesh node Cap_Ivory.003
+22:23:06 | INFO: Blender create Mesh node Collar_Al.002
+22:23:06 | INFO: Blender create Mesh node Cap_Ivory.004
+22:23:06 | INFO: Blender create Mesh node Meter_Edge
+22:23:06 | INFO: Blender create Mesh node Plate_Steel
+22:23:06 | INFO: Blender create Mesh node Port_Rubber
+22:23:06 | INFO: Blender create Mesh node Slit_Edge
+22:23:06 | INFO: Blender create Mesh node Slot_Edge
+22:23:06 | INFO: Blender create Mesh node Socket_Chrome
+22:23:06 | INFO: glTF import finished in 0.05s
+SUCCESS aux_console 1.4901161193847656e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:06 | INFO: Data are loaded, start creating Blender stuff
+22:23:06 | INFO: Blender create Mesh node Pad_Rubber
+22:23:06 | INFO: Blender create Mesh node Ridge_ABS
+22:23:06 | INFO: Blender create Mesh node Mount_Steel
+22:23:06 | INFO: glTF import finished in 0.02s
+SUCCESS pedal 1.666000468656264e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:07 | INFO: Data are loaded, start creating Blender stuff
+22:23:07 | INFO: Blender create Mesh node Hub_Al
+22:23:07 | INFO: Blender create Mesh node Inlay_Al
+22:23:07 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:07 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:07 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:07 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:07 | INFO: Blender create Mesh node Scale.005
+22:23:07 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:07 | INFO: Blender create Mesh node Tag_Edge
+22:23:07 | INFO: glTF import finished in 0.05s
+SUCCESS bc_pressure 9.313225746154785e-10
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:07 | INFO: Data are loaded, start creating Blender stuff
+22:23:07 | INFO: Blender create Mesh node Cabinet_Shell
+22:23:07 | INFO: Blender create Mesh node Cabinet_Shell.001
+22:23:07 | INFO: Blender create Mesh node Bolt_Al
+22:23:07 | INFO: Blender create Mesh node Enclosure_Shell.001
+22:23:07 | INFO: Blender create Mesh node Gasket_Edge.001
+22:23:07 | INFO: Blender create Mesh node Screen.002
+22:23:07 | INFO: Blender create Mesh node Slot_Edge
+22:23:07 | INFO: Blender create Mesh node Surround_Steel.001
+22:23:07 | INFO: Blender create Mesh node Enclosure_Shell.002
+22:23:07 | INFO: Blender create Mesh node Gasket_Edge.002
+22:23:07 | INFO: Blender create Mesh node Screen.003
+22:23:07 | INFO: Blender create Mesh node Surround_Steel.002
+22:23:07 | INFO: glTF import finished in 0.03s
+SUCCESS training 2.9802322387695312e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:07 | INFO: Data are loaded, start creating Blender stuff
+22:23:07 | INFO: Blender create Mesh node Base_Edge.001
+22:23:07 | INFO: Blender create Mesh node Cap_Green.002
+22:23:07 | INFO: Blender create Mesh node Collar_Al.001
+22:23:07 | INFO: Blender create Mesh node Cap_Red.003
+22:23:07 | INFO: Blender create Mesh node Cap_Green.003
+22:23:07 | INFO: Blender create Mesh node Cap_Green.004
+22:23:07 | INFO: Blender create Mesh node Cap_Green.005
+22:23:07 | INFO: Blender create Mesh node Cap_Green.006
+22:23:07 | INFO: Blender create Mesh node Cap_Red.004
+22:23:07 | INFO: Blender create Mesh node Cap_Green.007
+22:23:07 | INFO: Blender create Mesh node Tag_Edge.001
+22:23:07 | INFO: glTF import finished in 0.07s
+SUCCESS buttons 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:07 | INFO: Data are loaded, start creating Blender stuff
+22:23:07 | INFO: Blender create Mesh node Hub_Al
+22:23:07 | INFO: Blender create Mesh node Inlay_Al
+22:23:07 | INFO: Blender create Mesh node Lens_Glass
+22:23:07 | INFO: Blender create Mesh node Lip_Chrome
+22:23:07 | INFO: Blender create Mesh node Blade_Edge
+22:23:07 | INFO: Blender create Mesh node Recess_Edge
+22:23:07 | INFO: Blender create Mesh node Scale
+22:23:07 | INFO: Blender create Mesh node Seal_Rubber
+22:23:07 | INFO: Blender create Mesh node Tag_Edge
+22:23:07 | INFO: glTF import finished in 0.03s
+SUCCESS ammeter 1.4901161193847656e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:08 | INFO: Data are loaded, start creating Blender stuff
+22:23:08 | INFO: Blender create Mesh node Hub_Al
+22:23:08 | INFO: Blender create Mesh node Inlay_Al
+22:23:08 | INFO: Blender create Mesh node Lens_Glass
+22:23:08 | INFO: Blender create Mesh node Lip_Chrome
+22:23:08 | INFO: Blender create Mesh node Blade_Edge
+22:23:08 | INFO: Blender create Mesh node Recess_Edge
+22:23:08 | INFO: Blender create Mesh node Scale.001
+22:23:08 | INFO: Blender create Mesh node Seal_Rubber
+22:23:08 | INFO: Blender create Mesh node Tag_Edge
+22:23:08 | INFO: glTF import finished in 0.04s
+SUCCESS voltmeter 1.862645149230957e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:08 | INFO: Data are loaded, start creating Blender stuff
+22:23:08 | INFO: Blender create Mesh node Hub_Al
+22:23:08 | INFO: Blender create Mesh node Inlay_Al
+22:23:08 | INFO: Blender create Mesh node Lens_Glass
+22:23:08 | INFO: Blender create Mesh node Lip_Chrome
+22:23:08 | INFO: Blender create Mesh node Blade_Edge
+22:23:08 | INFO: Blender create Mesh node Recess_Edge
+22:23:08 | INFO: Blender create Mesh node Scale.002
+22:23:08 | INFO: Blender create Mesh node Seal_Rubber
+22:23:08 | INFO: Blender create Mesh node Tag_Edge
+22:23:08 | INFO: glTF import finished in 0.04s
+SUCCESS aux_gauge 1.4901161193847656e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:08 | INFO: Data are loaded, start creating Blender stuff
+22:23:08 | INFO: Blender create Mesh node Hub_Al
+22:23:08 | INFO: Blender create Mesh node Inlay_Al
+22:23:08 | INFO: Blender create Mesh node Lens_Glass.001
+22:23:08 | INFO: Blender create Mesh node Lip_ABS
+22:23:08 | INFO: Blender create Mesh node Blade_Ivory
+22:23:08 | INFO: Blender create Mesh node Recess_Edge.001
+22:23:08 | INFO: Blender create Mesh node Scale.003
+22:23:08 | INFO: Blender create Mesh node Seal_Rubber.001
+22:23:08 | INFO: Blender create Mesh node Tag_Edge
+22:23:08 | INFO: glTF import finished in 0.04s
+SUCCESS speedometer 6.006850114687196e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:08 | INFO: Data are loaded, start creating Blender stuff
+22:23:08 | INFO: Blender create Mesh node Hub_Al
+22:23:08 | INFO: Blender create Mesh node Inlay_Al
+22:23:08 | INFO: Blender create Mesh node Lens_Glass.002
+22:23:08 | INFO: Blender create Mesh node Lip_Chrome.001
+22:23:08 | INFO: Blender create Mesh node Blade_Edge.001
+22:23:08 | INFO: Blender create Mesh node Recess_Edge.002
+22:23:08 | INFO: Blender create Mesh node Scale.004
+22:23:08 | INFO: Blender create Mesh node Seal_Rubber.002
+22:23:08 | INFO: Blender create Mesh node Tag_Edge
+22:23:08 | INFO: glTF import finished in 0.05s
+SUCCESS mr_pressure 3.003425057343598e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:09 | INFO: Data are loaded, start creating Blender stuff
+22:23:09 | INFO: Blender create Mesh node Bolt_Al
+22:23:09 | INFO: Blender create Mesh node Nut_Chrome
+22:23:09 | INFO: Blender create Mesh node Knob_ABS
+22:23:09 | INFO: Blender create Mesh node Stem_Al
+22:23:09 | INFO: Blender create Mesh node Plate_Steel.001
+22:23:09 | INFO: Blender create Mesh node Slot_Edge
+22:23:09 | INFO: glTF import finished in 0.03s
+SUCCESS toggle 2.9802322387695312e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:09 | INFO: Data are loaded, start creating Blender stuff
+22:23:09 | INFO: Blender create Mesh node Knob_ABS.001
+22:23:09 | INFO: Blender create Mesh node Pointer_Milk
+22:23:09 | INFO: Blender create Mesh node Seat_Al
+22:23:09 | INFO: glTF import finished in 0.01s
+SUCCESS rotary 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:09 | INFO: Data are loaded, start creating Blender stuff
+22:23:09 | INFO: Blender create Mesh node Base_Edge.001
+22:23:09 | INFO: Blender create Mesh node Cap_Green.002
+22:23:09 | INFO: Blender create Mesh node Collar_Al.001
+22:23:09 | INFO: glTF import finished in 0.02s
+SUCCESS button 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:09 | INFO: Data are loaded, start creating Blender stuff
+22:23:09 | INFO: Blender create Mesh node Mark_Ivory
+22:23:09 | INFO: Blender create Mesh node Rocker_Steel
+22:23:09 | INFO: Blender create Mesh node Base_ABS
+22:23:09 | INFO: Blender create Mesh node Legend_Al
+22:23:09 | INFO: glTF import finished in 0.02s
+SUCCESS breaker 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:10 | INFO: Data are loaded, start creating Blender stuff
+22:23:10 | INFO: Blender create Mesh node Case_ABS
+22:23:10 | INFO: Blender create Mesh node Emitter_Milk
+22:23:10 | INFO: glTF import finished in 0.01s
+SUCCESS indicator 7.450580596923828e-09
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:10 | INFO: Data are loaded, start creating Blender stuff
+22:23:10 | INFO: Blender create Mesh node Box_ABS
+22:23:10 | INFO: Blender create Mesh node Light_Milk
+22:23:10 | INFO: glTF import finished in 0.01s
+SUCCESS instrument_light 0
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+22:23:10 | INFO: Data are loaded, start creating Blender stuff
+22:23:10 | INFO: Blender create Mesh node Bolt_Al
+22:23:10 | INFO: Blender create Mesh node Boss_Al
+22:23:10 | INFO: Blender create Mesh node Mount_Steel.001
+22:23:10 | INFO: Blender create Mesh node Cap_Al
+22:23:10 | INFO: Blender create Mesh node Lever_Chrome
+22:23:10 | INFO: Blender create Mesh node Slot_Edge
+22:23:10 | INFO: glTF import finished in 0.03s
+SUCCESS side_selector 1.4901161193847656e-08
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation').
+FBX version: 7400
+759 74 {'roots': ['Frame', 'Pedal', 'Console', 'Gauges', 'ADU', 'Monitor', 'TrainingFrame', 'AuxMonitor', 'TrainingScreen', 'Lamps', 'BreakerPanel', 'Buttons', 'Buzzer', 'AuxConsole', 'Breakers', 'PowerHandle', 'BrakeHandle', 'Switches', 'SideSelector', 'Radio', 'Cord'], 'triangles': 69112, 'nodes': 759, 'bytes': 1826704}
+Read blend: "C:\Users\taehun\Documents\ChatGPT\rail-simulator\Rail-Simulator-Assets\blender\cockpit.blend"

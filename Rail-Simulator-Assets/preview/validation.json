@@ -1,0 +1,172 @@
+{
+  "blend": 896,
+  "motion": 85,
+  "glb": {
+    "cockpit": {
+      "nodes": 886,
+      "max_pivot_error_m": 1.3743241686893043e-07,
+      "textures": 81
+    },
+    "desk_only": {
+      "nodes": 857,
+      "max_pivot_error_m": 1.3743241686893043e-07,
+      "textures": 79
+    },
+    "frame": {
+      "nodes": 52,
+      "max_pivot_error_m": 5.960464477539063e-08,
+      "textures": 0
+    },
+    "console": {
+      "nodes": 413,
+      "max_pivot_error_m": 1.3743241686893043e-07,
+      "textures": 50
+    },
+    "breaker_panel": {
+      "nodes": 321,
+      "max_pivot_error_m": 6.143906154658885e-08,
+      "textures": 29
+    },
+    "brake_handle": {
+      "nodes": 19,
+      "max_pivot_error_m": 0,
+      "textures": 0
+    },
+    "power_handle": {
+      "nodes": 28,
+      "max_pivot_error_m": 0,
+      "textures": 5
+    },
+    "gauges": {
+      "nodes": 51,
+      "max_pivot_error_m": 1.1944189326376765e-07,
+      "textures": 8
+    },
+    "switches": {
+      "nodes": 206,
+      "max_pivot_error_m": 2.9802322387695312e-08,
+      "textures": 25
+    },
+    "lamps": {
+      "nodes": 148,
+      "max_pivot_error_m": 1.3743241686893043e-07,
+      "textures": 18
+    },
+    "adu": {
+      "nodes": 8,
+      "max_pivot_error_m": 1.1944189326376765e-07,
+      "textures": 1
+    },
+    "monitor": {
+      "nodes": 13,
+      "max_pivot_error_m": 5.972094663188382e-08,
+      "textures": 1
+    },
+    "aux_monitor": {
+      "nodes": 13,
+      "max_pivot_error_m": 2.9802322387695312e-08,
+      "textures": 1
+    },
+    "radio": {
+      "nodes": 57,
+      "max_pivot_error_m": 8.429369702178807e-08,
+      "textures": 0
+    },
+    "buzzer": {
+      "nodes": 12,
+      "max_pivot_error_m": 0,
+      "textures": 0
+    },
+    "breakers": {
+      "nodes": 158,
+      "max_pivot_error_m": 4.2146848510894035e-08,
+      "textures": 0
+    },
+    "aux_console": {
+      "nodes": 53,
+      "max_pivot_error_m": 1.4901161193847656e-08,
+      "textures": 20
+    },
+    "pedal": {
+      "nodes": 14,
+      "max_pivot_error_m": 1.666000468656264e-08,
+      "textures": 0
+    },
+    "bc_pressure": {
+      "nodes": 10,
+      "max_pivot_error_m": 9.313225746154785e-10,
+      "textures": 1
+    },
+    "training": {
+      "nodes": 29,
+      "max_pivot_error_m": 2.9802322387695312e-08,
+      "textures": 2
+    },
+    "buttons": {
+      "nodes": 67,
+      "max_pivot_error_m": 0,
+      "textures": 7
+    },
+    "ammeter": {
+      "nodes": 10,
+      "max_pivot_error_m": 1.4901161193847656e-08,
+      "textures": 2
+    },
+    "voltmeter": {
+      "nodes": 10,
+      "max_pivot_error_m": 1.862645149230957e-08,
+      "textures": 2
+    },
+    "aux_gauge": {
+      "nodes": 10,
+      "max_pivot_error_m": 1.4901161193847656e-08,
+      "textures": 2
+    },
+    "speedometer": {
+      "nodes": 9,
+      "max_pivot_error_m": 2.9802322387695312e-08,
+      "textures": 1
+    },
+    "mr_pressure": {
+      "nodes": 11,
+      "max_pivot_error_m": 3.1828894262453654e-08,
+      "textures": 1
+    },
+    "toggle": {
+      "nodes": 2,
+      "max_pivot_error_m": 1.1175870895385742e-08,
+      "textures": 0
+    },
+    "rotary": {
+      "nodes": 21,
+      "max_pivot_error_m": 1.666000468656264e-08,
+      "textures": 3
+    },
+    "button": {
+      "nodes": 6,
+      "max_pivot_error_m": 0,
+      "textures": 0
+    },
+    "breaker": {
+      "nodes": 6,
+      "max_pivot_error_m": 0,
+      "textures": 0
+    },
+    "indicator": {
+      "nodes": 5,
+      "max_pivot_error_m": 1.1175870895385742e-08,
+      "textures": 1
+    },
+    "instrument_light": {
+      "nodes": 5,
+      "max_pivot_error_m": 1.1175870895385742e-08,
+      "textures": 1
+    },
+    "side_selector": {
+      "nodes": 16,
+      "max_pivot_error_m": 2.9802322387695312e-08,
+      "textures": 2
+    }
+  },
+  "fbx": 886
+}

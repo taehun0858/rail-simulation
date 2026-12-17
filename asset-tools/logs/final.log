@@ -1,0 +1,1382 @@
+Fra:1 Mem:67.80M (Peak 67.80M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Spine
+Fra:1 Mem:67.81M (Peak 67.81M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Kick
+Fra:1 Mem:67.81M (Peak 67.81M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Case
+Fra:1 Mem:67.81M (Peak 67.81M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Door
+Fra:1 Mem:67.83M (Peak 67.83M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Slot
+Fra:1 Mem:67.85M (Peak 67.85M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Case
+Fra:1 Mem:67.85M (Peak 67.85M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Access.Door
+Fra:1 Mem:67.86M (Peak 67.86M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Case
+Fra:1 Mem:67.86M (Peak 67.86M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Access.Door
+Fra:1 Mem:67.88M (Peak 67.88M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Sheet
+Fra:1 Mem:67.88M (Peak 67.88M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Lock
+Fra:1 Mem:67.88M (Peak 67.88M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Hinge
+Fra:1 Mem:67.91M (Peak 67.91M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Footplate
+Fra:1 Mem:67.91M (Peak 67.91M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Footplate2
+Fra:1 Mem:67.92M (Peak 67.92M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Pad
+Fra:1 Mem:68.04M (Peak 68.04M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Ridge
+Fra:1 Mem:68.08M (Peak 68.08M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Apron
+Fra:1 Mem:68.09M (Peak 68.09M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Worktop
+Fra:1 Mem:68.10M (Peak 68.10M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.CenterLip
+Fra:1 Mem:68.12M (Peak 68.12M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Back
+Fra:1 Mem:68.13M (Peak 68.13M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Rail
+Fra:1 Mem:68.16M (Peak 68.16M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Serial
+Fra:1 Mem:68.16M (Peak 68.16M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Number
+Fra:1 Mem:68.17M (Peak 68.17M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Seal
+Fra:1 Mem:68.17M (Peak 68.17M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Lip
+Fra:1 Mem:68.19M (Peak 68.19M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Recess
+Fra:1 Mem:68.25M (Peak 68.25M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Needle.Blade
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Scale
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Tag
+Fra:1 Mem:68.29M (Peak 68.29M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Scale
+Fra:1 Mem:68.33M (Peak 68.33M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Tag
+Fra:1 Mem:68.34M (Peak 68.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Scale
+Fra:1 Mem:68.34M (Peak 68.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Tag
+Fra:1 Mem:68.35M (Peak 68.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Seal
+Fra:1 Mem:68.35M (Peak 68.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Recess
+Fra:1 Mem:68.38M (Peak 68.38M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Needle.Blade
+Fra:1 Mem:68.42M (Peak 68.42M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Lens
+Fra:1 Mem:68.43M (Peak 68.43M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Recess
+Fra:1 Mem:68.48M (Peak 68.48M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Needle.Blade
+Fra:1 Mem:68.49M (Peak 68.49M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.BCNeedle.Blade
+Fra:1 Mem:68.49M (Peak 68.49M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Rim
+Fra:1 Mem:68.54M (Peak 68.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Screen
+Fra:1 Mem:68.60M (Peak 68.60M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Key
+Fra:1 Mem:68.62M (Peak 68.62M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Guard
+Fra:1 Mem:68.63M (Peak 68.63M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Enclosure
+Fra:1 Mem:68.64M (Peak 68.64M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Screen
+Fra:1 Mem:68.67M (Peak 68.67M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank.Plate
+Fra:1 Mem:68.70M (Peak 68.70M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank2.Plate
+Fra:1 Mem:68.70M (Peak 68.70M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Case
+Fra:1 Mem:68.71M (Peak 68.71M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Emitter
+Fra:1 Mem:68.71M (Peak 68.71M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Legend
+Fra:1 Mem:68.71M (Peak 68.71M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp2.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp3.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp4.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp5.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp7.Legend
+Fra:1 Mem:68.72M (Peak 68.72M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp8.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp9.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp10.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp11.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp12.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp13.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp14.Legend
+Fra:1 Mem:68.73M (Peak 68.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Plate
+Fra:1 Mem:68.74M (Peak 68.74M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Name
+Fra:1 Mem:68.74M (Peak 68.74M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Bar
+Fra:1 Mem:68.74M (Peak 68.74M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Index
+Fra:1 Mem:68.75M (Peak 68.75M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Seal
+Fra:1 Mem:68.75M (Peak 68.75M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Inset
+Fra:1 Mem:68.76M (Peak 68.76M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Post
+Fra:1 Mem:68.77M (Peak 68.77M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Guard
+Fra:1 Mem:68.78M (Peak 68.78M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap.Arc
+Fra:1 Mem:68.93M (Peak 68.93M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EPanDS
+Fra:1 Mem:68.94M (Peak 68.94M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Pull
+Fra:1 Mem:68.95M (Peak 68.95M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Face.Panel
+Fra:1 Mem:68.95M (Peak 68.95M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Panel
+Fra:1 Mem:68.98M (Peak 68.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Seal
+Fra:1 Mem:69.00M (Peak 69.00M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Bezel
+Fra:1 Mem:69.01M (Peak 69.01M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Seal
+Fra:1 Mem:69.02M (Peak 69.02M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Inset
+Fra:1 Mem:69.05M (Peak 69.05M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Bezel
+Fra:1 Mem:69.10M (Peak 69.10M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Cap
+Fra:1 Mem:69.11M (Peak 69.11M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Label
+Fra:1 Mem:69.13M (Peak 69.13M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Bezel
+Fra:1 Mem:69.14M (Peak 69.14M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Label
+Fra:1 Mem:69.22M (Peak 69.22M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Bezel
+Fra:1 Mem:69.24M (Peak 69.24M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Bezel
+Fra:1 Mem:69.25M (Peak 69.25M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Label
+Fra:1 Mem:69.26M (Peak 69.26M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Bezel
+Fra:1 Mem:69.27M (Peak 69.27M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Label
+Fra:1 Mem:69.30M (Peak 69.30M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Bezel
+Fra:1 Mem:69.34M (Peak 69.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Label
+Fra:1 Mem:69.35M (Peak 69.35M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Bezel
+Fra:1 Mem:69.36M (Peak 69.36M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Flange
+Fra:1 Mem:69.38M (Peak 69.38M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Grille
+Fra:1 Mem:69.41M (Peak 69.41M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent2
+Fra:1 Mem:69.41M (Peak 69.41M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent4
+Fra:1 Mem:69.42M (Peak 69.42M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Plate
+Fra:1 Mem:69.43M (Peak 69.43M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent5
+Fra:1 Mem:69.51M (Peak 69.51M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Surround
+Fra:1 Mem:69.51M (Peak 69.51M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Slit
+Fra:1 Mem:69.52M (Peak 69.52M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num2
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band3
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band4
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num6
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band6
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band7
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key8
+Fra:1 Mem:69.53M (Peak 69.53M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text2
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text4
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key12
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text6
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.Well
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Base
+Fra:1 Mem:69.55M (Peak 69.55M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Legend
+Fra:1 Mem:69.56M (Peak 69.56M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Mark
+Fra:1 Mem:69.58M (Peak 69.58M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Deck
+Fra:1 Mem:69.59M (Peak 69.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing
+Fra:1 Mem:69.59M (Peak 69.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing2
+Fra:1 Mem:69.61M (Peak 69.61M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing3
+Fra:1 Mem:69.62M (Peak 69.62M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Drum
+Fra:1 Mem:69.64M (Peak 69.64M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Head
+Fra:1 Mem:69.66M (Peak 69.66M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Arm
+Fra:1 Mem:69.71M (Peak 69.71M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Secondary
+Fra:1 Mem:69.73M (Peak 69.73M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch
+Fra:1 Mem:69.74M (Peak 69.74M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch3
+Fra:1 Mem:69.76M (Peak 69.76M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch5
+Fra:1 Mem:69.76M (Peak 69.76M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Deck
+Fra:1 Mem:69.81M (Peak 69.81M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Housing3
+Fra:1 Mem:69.82M (Peak 69.82M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Arm
+Fra:1 Mem:69.83M (Peak 69.83M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Ball
+Fra:1 Mem:69.83M (Peak 69.83M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Main.Plate
+Fra:1 Mem:69.87M (Peak 69.87M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Seal
+Fra:1 Mem:69.89M (Peak 69.89M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Inset
+Fra:1 Mem:69.90M (Peak 69.90M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Label
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Bezel
+Fra:1 Mem:69.98M (Peak 69.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Label
+Fra:1 Mem:70.02M (Peak 70.02M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Bezel
+Fra:1 Mem:70.08M (Peak 70.08M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Label
+Fra:1 Mem:70.09M (Peak 70.09M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Bezel
+Fra:1 Mem:70.11M (Peak 70.11M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Label
+Fra:1 Mem:70.14M (Peak 70.14M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Plate
+Fra:1 Mem:70.14M (Peak 70.14M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Nut
+Fra:1 Mem:70.15M (Peak 70.15M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark
+Fra:1 Mem:70.15M (Peak 70.15M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark2
+Fra:1 Mem:70.17M (Peak 70.17M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark3
+Fra:1 Mem:70.17M (Peak 70.17M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark4
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Knob.Line
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Plate
+Fra:1 Mem:70.21M (Peak 70.21M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Rim
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark2
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Lever
+Fra:1 Mem:70.25M (Peak 70.25M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Plate
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark
+Fra:1 Mem:70.32M (Peak 70.32M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark2
+Fra:1 Mem:70.32M (Peak 70.32M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Name
+Fra:1 Mem:70.33M (Peak 70.33M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Plate
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Tag
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Label
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Inset
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Bezel
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Mount
+Fra:1 Mem:70.37M (Peak 70.37M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Label
+Fra:1 Mem:70.41M (Peak 70.41M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Boss
+Fra:1 Mem:70.42M (Peak 70.42M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Pivot.Lever
+Fra:1 Mem:70.44M (Peak 70.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.RadioSupport
+Fra:1 Mem:70.44M (Peak 70.44M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Plate
+Fra:1 Mem:70.47M (Peak 70.47M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Socket
+Fra:1 Mem:70.48M (Peak 70.48M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Cap
+Fra:1 Mem:70.50M (Peak 70.50M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key5.Cap
+Fra:1 Mem:70.55M (Peak 70.55M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Badge
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Cup
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Grip
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:70.98M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_102.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialA.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialV.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialAux.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialSpeed.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialMR.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialADU.png
+Fra:1 Mem:67.90M (Peak 70.98M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Vehicle.png
+Fra:1 Mem:76.89M (Peak 76.89M) | Time:00:00.07 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Images | Loading Print_35.png
+Fra:1 Mem:77.21M (Peak 77.21M) | Time:00:00.07 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Images | Loading Print_36.png
+Fra:1 Mem:77.03M (Peak 77.21M) | Time:00:00.07 | Mem:0.43M, Peak:0.43M | Scene, ViewLayer | Updating Images | Loading Print_101.png
+Fra:1 Mem:77.39M (Peak 77.39M) | Time:00:00.07 | Mem:0.64M, Peak:0.64M | Scene, ViewLayer | Updating Images | Loading Print_37.png
+Fra:1 Mem:77.34M (Peak 77.39M) | Time:00:00.07 | Mem:0.85M, Peak:0.85M | Scene, ViewLayer | Updating Images | Loading Print_38.png
+Fra:1 Mem:77.49M (Peak 77.49M) | Time:00:00.07 | Mem:0.99M, Peak:0.99M | Scene, ViewLayer | Updating Images | Loading Print_39.png
+Fra:1 Mem:77.49M (Peak 77.49M) | Time:00:00.07 | Mem:1.13M, Peak:1.13M | Scene, ViewLayer | Updating Images | Loading Print_40.png
+Fra:1 Mem:77.48M (Peak 77.49M) | Time:00:00.07 | Mem:1.30M, Peak:1.30M | Scene, ViewLayer | Updating Images | Loading Print_100.png
+Fra:1 Mem:78.78M (Peak 78.78M) | Time:00:00.07 | Mem:1.44M, Peak:1.44M | Scene, ViewLayer | Updating Images | Loading Print_41.png
+Fra:1 Mem:78.92M (Peak 78.92M) | Time:00:00.07 | Mem:1.58M, Peak:1.58M | Scene, ViewLayer | Updating Images | Loading Print_42.png
+Fra:1 Mem:77.91M (Peak 78.92M) | Time:00:00.07 | Mem:2.58M, Peak:2.58M | Scene, ViewLayer | Updating Images | Loading Print_43.png
+Fra:1 Mem:80.71M (Peak 80.71M) | Time:00:00.07 | Mem:2.87M, Peak:2.87M | Scene, ViewLayer | Updating Images | Loading Print_44.png
+Fra:1 Mem:80.56M (Peak 80.71M) | Time:00:00.07 | Mem:3.01M, Peak:3.01M | Scene, ViewLayer | Updating Images | Loading Print_45.png
+Fra:1 Mem:79.56M (Peak 80.71M) | Time:00:00.07 | Mem:3.15M, Peak:3.15M | Scene, ViewLayer | Updating Images | Loading Print_46.png
+Fra:1 Mem:80.97M (Peak 80.97M) | Time:00:00.07 | Mem:4.15M, Peak:4.15M | Scene, ViewLayer | Updating Images | Loading Print_47.png
+Fra:1 Mem:81.18M (Peak 81.18M) | Time:00:00.07 | Mem:4.15M, Peak:4.15M | Scene, ViewLayer | Updating Images | Loading Print_48.png
+Fra:1 Mem:81.02M (Peak 81.18M) | Time:00:00.07 | Mem:4.29M, Peak:4.29M | Scene, ViewLayer | Updating Images | Loading Print_49.png
+Fra:1 Mem:80.02M (Peak 81.18M) | Time:00:00.07 | Mem:5.29M, Peak:5.29M | Scene, ViewLayer | Updating Images | Loading Print_50.png
+Fra:1 Mem:79.81M (Peak 81.18M) | Time:00:00.07 | Mem:5.49M, Peak:5.49M | Scene, ViewLayer | Updating Images | Loading Print_99.png
+Fra:1 Mem:81.83M (Peak 82.11M) | Time:00:00.08 | Mem:5.63M, Peak:5.63M | Scene, ViewLayer | Updating Images | Loading Print_51.png
+Fra:1 Mem:80.97M (Peak 82.11M) | Time:00:00.08 | Mem:6.90M, Peak:6.90M | Scene, ViewLayer | Updating Images | Loading Print_52.png
+Fra:1 Mem:80.97M (Peak 82.11M) | Time:00:00.08 | Mem:7.90M, Peak:7.90M | Scene, ViewLayer | Updating Images | Loading Print_53.png
+Fra:1 Mem:80.88M (Peak 82.11M) | Time:00:00.08 | Mem:8.04M, Peak:8.04M | Scene, ViewLayer | Updating Images | Loading Print_54.png
+Fra:1 Mem:80.81M (Peak 82.11M) | Time:00:00.08 | Mem:8.10M, Peak:8.10M | Scene, ViewLayer | Updating Images | Loading Print_55.png
+Fra:1 Mem:80.03M (Peak 82.11M) | Time:00:00.08 | Mem:9.10M, Peak:9.10M | Scene, ViewLayer | Updating Images | Loading Print_56.png
+Fra:1 Mem:80.01M (Peak 82.11M) | Time:00:00.08 | Mem:9.25M, Peak:9.25M | Scene, ViewLayer | Updating Images | Loading Print_98.png
+Fra:1 Mem:80.07M (Peak 82.11M) | Time:00:00.08 | Mem:9.46M, Peak:9.46M | Scene, ViewLayer | Updating Images | Loading Print_57.png
+Fra:1 Mem:81.20M (Peak 82.11M) | Time:00:00.08 | Mem:9.46M, Peak:9.46M | Scene, ViewLayer | Updating Images | Loading Print_58.png
+Fra:1 Mem:81.37M (Peak 82.11M) | Time:00:00.08 | Mem:9.60M, Peak:9.60M | Scene, ViewLayer | Updating Images | Loading Print_59.png
+Fra:1 Mem:81.56M (Peak 82.11M) | Time:00:00.08 | Mem:9.74M, Peak:9.74M | Scene, ViewLayer | Updating Images | Loading Print_60.png
+Fra:1 Mem:81.57M (Peak 82.11M) | Time:00:00.08 | Mem:10.08M, Peak:10.08M | Scene, ViewLayer | Updating Images | Loading Print_61.png
+Fra:1 Mem:81.87M (Peak 82.11M) | Time:00:00.08 | Mem:10.44M, Peak:10.44M | Scene, ViewLayer | Updating Images | Loading Print_62.png
+Fra:1 Mem:81.87M (Peak 82.11M) | Time:00:00.08 | Mem:10.49M, Peak:10.49M | Scene, ViewLayer | Updating Images | Loading Print_63.png
+Fra:1 Mem:82.13M (Peak 82.13M) | Time:00:00.08 | Mem:10.49M, Peak:10.49M | Scene, ViewLayer | Updating Images | Loading Print_64.png
+Fra:1 Mem:82.13M (Peak 82.13M) | Time:00:00.08 | Mem:10.66M, Peak:10.66M | Scene, ViewLayer | Updating Images | Loading Print_65.png
+Fra:1 Mem:82.31M (Peak 82.31M) | Time:00:00.08 | Mem:10.72M, Peak:10.72M | Scene, ViewLayer | Updating Images | Loading Print_66.png
+Fra:1 Mem:82.12M (Peak 82.31M) | Time:00:00.08 | Mem:10.90M, Peak:10.90M | Scene, ViewLayer | Updating Images | Loading Print_67.png
+Fra:1 Mem:81.94M (Peak 82.31M) | Time:00:00.08 | Mem:11.07M, Peak:11.07M | Scene, ViewLayer | Updating Images | Loading Print_68.png
+Fra:1 Mem:81.69M (Peak 82.31M) | Time:00:00.08 | Mem:11.33M, Peak:11.33M | Scene, ViewLayer | Updating Images | Loading Print_97.png
+Fra:1 Mem:83.58M (Peak 83.94M) | Time:00:00.08 | Mem:11.72M, Peak:11.72M | Scene, ViewLayer | Updating Images | Loading Print_69.png
+Fra:1 Mem:83.76M (Peak 83.94M) | Time:00:00.08 | Mem:11.72M, Peak:11.72M | Scene, ViewLayer | Updating Images | Loading Print_70.png
+Fra:1 Mem:83.58M (Peak 83.94M) | Time:00:00.08 | Mem:11.89M, Peak:11.89M | Scene, ViewLayer | Updating Images | Loading Print_71.png
+Fra:1 Mem:83.58M (Peak 83.94M) | Time:00:00.08 | Mem:11.94M, Peak:11.94M | Scene, ViewLayer | Updating Images | Loading Print_72.png
+Fra:1 Mem:83.74M (Peak 83.94M) | Time:00:00.08 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Updating Images | Loading Print_73.png
+Fra:1 Mem:83.79M (Peak 83.94M) | Time:00:00.08 | Mem:12.05M, Peak:12.05M | Scene, ViewLayer | Updating Images | Loading Print_74.png
+Fra:1 Mem:83.85M (Peak 83.94M) | Time:00:00.08 | Mem:12.10M, Peak:12.10M | Scene, ViewLayer | Updating Images | Loading Print_75.png
+Fra:1 Mem:83.89M (Peak 83.94M) | Time:00:00.08 | Mem:12.15M, Peak:12.15M | Scene, ViewLayer | Updating Images | Loading Print_76.png
+Fra:1 Mem:84.11M (Peak 84.11M) | Time:00:00.08 | Mem:12.21M, Peak:12.21M | Scene, ViewLayer | Updating Images | Loading Print_77.png
+Fra:1 Mem:84.05M (Peak 84.11M) | Time:00:00.08 | Mem:12.26M, Peak:12.26M | Scene, ViewLayer | Updating Images | Loading Print_78.png
+Fra:1 Mem:82.40M (Peak 84.11M) | Time:00:00.08 | Mem:14.11M, Peak:14.11M | Scene, ViewLayer | Updating Images | Loading Print_79.png
+Fra:1 Mem:82.46M (Peak 84.11M) | Time:00:00.08 | Mem:14.17M, Peak:14.17M | Scene, ViewLayer | Updating Images | Loading Print_80.png
+Fra:1 Mem:82.41M (Peak 84.11M) | Time:00:00.08 | Mem:14.22M, Peak:14.22M | Scene, ViewLayer | Updating Images | Loading Print_81.png
+Fra:1 Mem:82.57M (Peak 84.11M) | Time:00:00.08 | Mem:14.27M, Peak:14.27M | Scene, ViewLayer | Updating Images | Loading Print_82.png
+Fra:1 Mem:82.56M (Peak 84.11M) | Time:00:00.08 | Mem:14.32M, Peak:14.32M | Scene, ViewLayer | Updating Images | Loading Print_83.png
+Fra:1 Mem:82.39M (Peak 84.11M) | Time:00:00.08 | Mem:14.48M, Peak:14.48M | Scene, ViewLayer | Updating Images | Loading Print_96.png
+Fra:1 Mem:82.52M (Peak 84.11M) | Time:00:00.08 | Mem:14.53M, Peak:14.53M | Scene, ViewLayer | Updating Images | Loading Print_84.png
+Fra:1 Mem:82.58M (Peak 84.11M) | Time:00:00.08 | Mem:14.60M, Peak:14.60M | Scene, ViewLayer | Updating Images | Loading Print_85.png
+Fra:1 Mem:82.78M (Peak 84.11M) | Time:00:00.08 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Images | Loading Print_86.png
+Fra:1 Mem:82.99M (Peak 84.11M) | Time:00:00.08 | Mem:14.73M, Peak:14.73M | Scene, ViewLayer | Updating Images | Loading Print_87.png
+Fra:1 Mem:82.95M (Peak 84.11M) | Time:00:00.08 | Mem:14.79M, Peak:14.79M | Scene, ViewLayer | Updating Images | Loading Print_88.png
+Fra:1 Mem:82.88M (Peak 84.11M) | Time:00:00.08 | Mem:14.86M, Peak:14.86M | Scene, ViewLayer | Updating Images | Loading Print_89.png
+Fra:1 Mem:82.98M (Peak 84.11M) | Time:00:00.08 | Mem:14.96M, Peak:14.96M | Scene, ViewLayer | Updating Images | Loading Print_90.png
+Fra:1 Mem:82.99M (Peak 84.11M) | Time:00:00.08 | Mem:14.99M, Peak:14.99M | Scene, ViewLayer | Updating Images | Loading Print_92.png
+Fra:1 Mem:83.14M (Peak 84.11M) | Time:00:00.08 | Mem:15.03M, Peak:15.03M | Scene, ViewLayer | Updating Images | Loading Print_93.png
+Fra:1 Mem:83.17M (Peak 84.11M) | Time:00:00.08 | Mem:15.06M, Peak:15.06M | Scene, ViewLayer | Updating Images | Loading Print_94.png
+Fra:1 Mem:83.69M (Peak 84.11M) | Time:00:00.08 | Mem:15.10M, Peak:15.10M | Scene, ViewLayer | Updating Images | Loading Print_95.png
+Fra:1 Mem:63.26M (Peak 84.11M) | Time:00:00.09 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:63.26M (Peak 84.11M) | Time:00:00.09 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:63.26M (Peak 84.11M) | Time:00:00.09 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:63.26M (Peak 84.11M) | Time:00:00.09 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:63.40M (Peak 84.11M) | Time:00:00.10 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:63.57M (Peak 84.11M) | Time:00:00.10 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:63.57M (Peak 84.11M) | Time:00:00.10 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:63.57M (Peak 84.11M) | Time:00:00.10 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:63.57M (Peak 84.11M) | Time:00:00.10 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:63.57M (Peak 84.11M) | Time:00:00.10 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:63.90M (Peak 84.11M) | Time:00:00.10 | Mem:17.11M, Peak:17.11M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Bolt_Al 2/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Lock_Al 5/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Hinge_Edge 6/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Ridge_ABS 7/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Rail_ABS 8/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Lip_Chrome 10/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Recess_Edge 11/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.39M, Peak:17.39M | Scene, ViewLayer | Updating Geometry BVH Recess_Edge 11/58 | Building BVH 0%
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.39M, Peak:17.39M | Scene, ViewLayer | Updating Geometry BVH Recess_Edge 11/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.42M, Peak:17.42M | Scene, ViewLayer | Updating Geometry BVH Blade_Edge 12/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.46M, Peak:17.47M | Scene, ViewLayer | Updating Geometry BVH Hub_Al 13/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.46M, Peak:17.47M | Scene, ViewLayer | Updating Geometry BVH Lens_Glass 14/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.53M, Peak:17.54M | Scene, ViewLayer | Updating Geometry BVH Guard_ABS 16/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.55M, Peak:17.55M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensSmoke 19/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.54M, Peak:17.56M | Scene, ViewLayer | Updating Geometry BVH Rim_Steel 18/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.55M, Peak:17.56M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensRed 20/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.58M, Peak:17.58M | Scene, ViewLayer | Updating Geometry BVH Cradle_Rubber 57/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.58M, Peak:17.58M | Scene, ViewLayer | Updating Geometry BVH Arc_Ivory 21/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.59M, Peak:17.59M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.001 23/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.59M, Peak:17.59M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.001 24/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.63M, Peak:17.63M | Scene, ViewLayer | Updating Geometry BVH Cap_CapBlue 25/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.64M, Peak:17.64M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.002 27/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Geometry BVH Cap_Milk 55/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.66M, Peak:17.66M | Scene, ViewLayer | Updating Geometry BVH Socket_ABS.001 54/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.66M, Peak:17.66M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.001 29/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.66M, Peak:17.66M | Scene, ViewLayer | Updating Geometry BVH Boss_Al 53/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.67M, Peak:17.67M | Scene, ViewLayer | Updating Geometry BVH Cap_Mushroom.001 30/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.73M, Peak:17.73M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.002 33/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.77M, Peak:17.79M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.003 34/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.82M, Peak:17.82M | Scene, ViewLayer | Updating Geometry BVH Slit_Rubber 35/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.82M, Peak:17.82M | Scene, ViewLayer | Updating Geometry BVH Seat_Chrome 52/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.93M, Peak:17.94M | Scene, ViewLayer | Updating Geometry BVH Rim_Chrome 51/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.94M, Peak:17.95M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.002 37/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.95M, Peak:17.95M | Scene, ViewLayer | Updating Geometry BVH Rocker_Steel 40/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.96M, Peak:17.96M | Scene, ViewLayer | Updating Geometry BVH Housing_Edge 42/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.97M, Peak:17.98M | Scene, ViewLayer | Updating Geometry BVH Housing_Al 43/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.98M, Peak:17.98M | Scene, ViewLayer | Updating Geometry BVH Housing_Chrome 44/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:17.99M, Peak:17.99M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.002 50/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:18.05M, Peak:18.05M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.006 45/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:18.06M, Peak:18.06M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.003 46/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:18.08M, Peak:18.09M | Scene, ViewLayer | Updating Geometry BVH Cap_CapGreen.001 48/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:18.09M, Peak:18.10M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.004 49/58 | Building BVH
+Fra:1 Mem:63.84M (Peak 84.11M) | Time:00:00.10 | Mem:18.23M, Peak:18.25M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:63.85M (Peak 84.11M) | Time:00:00.10 | Mem:18.23M, Peak:18.25M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:63.85M (Peak 84.11M) | Time:00:00.10 | Mem:20.44M, Peak:21.36M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:63.85M (Peak 84.11M) | Time:00:00.10 | Mem:20.44M, Peak:21.36M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:20.44M, Peak:21.36M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.54M, Peak:21.54M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.54M, Peak:21.54M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.55M, Peak:21.55M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.55M, Peak:21.55M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.55M, Peak:21.55M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.63M, Peak:21.63M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:64.95M (Peak 84.11M) | Time:00:00.10 | Mem:21.63M, Peak:21.63M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:64.98M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:64.98M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:64.98M (Peak 84.11M) | Time:00:00.10 | Mem:21.57M, Peak:21.65M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:64.98M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:64.98M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:65.00M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:65.00M (Peak 84.11M) | Time:00:00.10 | Mem:21.65M, Peak:21.65M | Scene, ViewLayer | Sample 0/6
+Fra:1 Mem:232.12M (Peak 232.12M) | Time:00:01.06 | Remaining:00:04.80 | Mem:188.66M, Peak:188.66M | Scene, ViewLayer | Sample 1/6
+Fra:1 Mem:302.43M (Peak 407.90M) | Time:00:19.45 | Mem:188.66M, Peak:188.66M | Scene, ViewLayer | Sample 6/6
+Fra:1 Mem:302.43M (Peak 407.90M) | Time:00:19.45 | Mem:188.66M, Peak:188.66M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\taehun\Documents\ChatGPT\rail-simulator\Rail-Simulator-Assets\renders\Overview.png'
+Time: 00:20.13 (Saving: 00:00.64)
+
+Fra:1 Mem:69.93M (Peak 69.93M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Spine
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Kick
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Case
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Slot
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Case
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Access.Door
+Fra:1 Mem:69.96M (Peak 69.96M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Case
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Access.Door
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Sheet
+Fra:1 Mem:69.98M (Peak 69.98M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Lock
+Fra:1 Mem:69.99M (Peak 69.99M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Hinge
+Fra:1 Mem:69.99M (Peak 69.99M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Ridge
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Apron
+Fra:1 Mem:70.06M (Peak 70.06M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Worktop
+Fra:1 Mem:70.08M (Peak 70.08M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Housing
+Fra:1 Mem:70.12M (Peak 70.12M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Back
+Fra:1 Mem:70.15M (Peak 70.15M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Fascia
+Fra:1 Mem:70.17M (Peak 70.17M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Rail
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Number
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Divider
+Fra:1 Mem:70.21M (Peak 70.21M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Seal
+Fra:1 Mem:70.21M (Peak 70.21M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Recess
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Scale
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Hub
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Lens
+Fra:1 Mem:70.28M (Peak 70.28M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Tag
+Fra:1 Mem:70.30M (Peak 70.30M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Scale
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Tag
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Scale
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Seal
+Fra:1 Mem:70.31M (Peak 70.31M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Lip
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Scale
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Needle.Blade
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Seal
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Lip
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Scale
+Fra:1 Mem:70.39M (Peak 70.39M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Lens
+Fra:1 Mem:70.42M (Peak 70.42M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.BCNeedle.Blade
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Body
+Fra:1 Mem:70.46M (Peak 70.46M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Rim
+Fra:1 Mem:70.46M (Peak 70.46M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Key
+Fra:1 Mem:70.48M (Peak 70.48M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Guard
+Fra:1 Mem:70.48M (Peak 70.48M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Surround
+Fra:1 Mem:70.49M (Peak 70.49M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Gasket
+Fra:1 Mem:70.49M (Peak 70.49M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Screen
+Fra:1 Mem:70.50M (Peak 70.50M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingFrame.Cabinet2
+Fra:1 Mem:70.50M (Peak 70.50M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Enclosure
+Fra:1 Mem:70.51M (Peak 70.51M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Surround
+Fra:1 Mem:70.52M (Peak 70.52M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Gasket
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Screen
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Enclosure
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Gasket
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Screen
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank.Plate
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank2.Plate
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Case
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Rim
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Emitter
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp2.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp3.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp4.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp5.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Emitter
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp7.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp9.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp10.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp11.Emitter
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp12.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp13.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp14.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Plate
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Name
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Ring
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Cap
+Fra:1 Mem:70.61M (Peak 70.61M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Bar
+Fra:1 Mem:70.61M (Peak 70.61M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Index
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Nut
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Bezel
+Fra:1 Mem:70.64M (Peak 70.64M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap
+Fra:1 Mem:70.65M (Peak 70.65M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Guard
+Fra:1 Mem:70.66M (Peak 70.66M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap.Arc
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EPanDS
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Cabinet
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Tray
+Fra:1 Mem:70.72M (Peak 70.72M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Pull
+Fra:1 Mem:70.73M (Peak 70.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Face.Panel
+Fra:1 Mem:70.73M (Peak 70.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Panel
+Fra:1 Mem:70.73M (Peak 70.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Seal
+Fra:1 Mem:70.74M (Peak 70.74M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Nut
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Inset
+Fra:1 Mem:70.76M (Peak 70.76M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Bezel
+Fra:1 Mem:70.78M (Peak 70.78M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Cap
+Fra:1 Mem:70.80M (Peak 70.80M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Seal
+Fra:1 Mem:70.80M (Peak 70.80M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Inset
+Fra:1 Mem:70.82M (Peak 70.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Bezel
+Fra:1 Mem:70.83M (Peak 70.83M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Post
+Fra:1 Mem:70.85M (Peak 70.85M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Cap
+Fra:1 Mem:70.85M (Peak 70.85M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Label
+Fra:1 Mem:70.88M (Peak 70.87M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Bezel
+Fra:1 Mem:70.87M (Peak 70.87M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Bezel
+Fra:1 Mem:70.89M (Peak 70.89M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Label
+Fra:1 Mem:70.90M (Peak 70.90M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Bezel
+Fra:1 Mem:70.91M (Peak 70.91M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Label
+Fra:1 Mem:70.91M (Peak 70.91M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Bezel
+Fra:1 Mem:70.91M (Peak 70.91M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Label
+Fra:1 Mem:70.94M (Peak 70.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Bezel
+Fra:1 Mem:70.94M (Peak 70.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Label
+Fra:1 Mem:70.95M (Peak 70.95M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Grille
+Fra:1 Mem:70.98M (Peak 70.98M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent
+Fra:1 Mem:70.99M (Peak 70.99M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent3
+Fra:1 Mem:70.99M (Peak 70.99M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent4
+Fra:1 Mem:70.99M (Peak 70.99M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Plate
+Fra:1 Mem:71.01M (Peak 71.01M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Surround
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Display
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Slit
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num2
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band3
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num4
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num6
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band7
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text2
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text4
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key12
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text6
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Base
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Legend
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Rocker
+Fra:1 Mem:71.04M (Peak 71.04M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Mark
+Fra:1 Mem:71.06M (Peak 71.06M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Deck
+Fra:1 Mem:71.07M (Peak 71.07M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing
+Fra:1 Mem:71.07M (Peak 71.07M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing2
+Fra:1 Mem:71.08M (Peak 71.08M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing3
+Fra:1 Mem:71.10M (Peak 71.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Head
+Fra:1 Mem:71.12M (Peak 71.12M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Grip
+Fra:1 Mem:71.15M (Peak 71.15M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Secondary
+Fra:1 Mem:71.15M (Peak 71.15M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch3
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch4
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch5
+Fra:1 Mem:71.19M (Peak 71.19M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Deck
+Fra:1 Mem:71.19M (Peak 71.19M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Housing3
+Fra:1 Mem:71.19M (Peak 71.19M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Drum
+Fra:1 Mem:71.21M (Peak 71.21M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Arm
+Fra:1 Mem:71.23M (Peak 71.23M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Ball
+Fra:1 Mem:71.25M (Peak 71.25M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Main.Plate
+Fra:1 Mem:71.26M (Peak 71.26M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Seal
+Fra:1 Mem:71.26M (Peak 71.26M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Inset
+Fra:1 Mem:71.27M (Peak 71.27M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Cap
+Fra:1 Mem:71.30M (Peak 71.30M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Label
+Fra:1 Mem:71.31M (Peak 71.31M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Bezel
+Fra:1 Mem:71.33M (Peak 71.33M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Label
+Fra:1 Mem:71.34M (Peak 71.34M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Bezel
+Fra:1 Mem:71.35M (Peak 71.35M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Label
+Fra:1 Mem:71.35M (Peak 71.35M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Bezel
+Fra:1 Mem:71.36M (Peak 71.36M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Plate
+Fra:1 Mem:71.37M (Peak 71.37M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Nut
+Fra:1 Mem:71.37M (Peak 71.37M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Post
+Fra:1 Mem:71.38M (Peak 71.38M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark
+Fra:1 Mem:71.38M (Peak 71.38M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark2
+Fra:1 Mem:71.39M (Peak 71.39M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark3
+Fra:1 Mem:71.39M (Peak 71.39M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Knob.Dial
+Fra:1 Mem:71.40M (Peak 71.40M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Plate
+Fra:1 Mem:71.41M (Peak 71.41M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Rim
+Fra:1 Mem:71.41M (Peak 71.41M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark
+Fra:1 Mem:71.43M (Peak 71.43M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Light2
+Fra:1 Mem:71.43M (Peak 71.43M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark2
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Seat
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Boss
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Plate
+Fra:1 Mem:71.46M (Peak 71.46M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark2
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Pivot.Lever
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Name
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Plate
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Tag
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Rocker.Key
+Fra:1 Mem:71.48M (Peak 71.48M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Label
+Fra:1 Mem:71.48M (Peak 71.48M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Seal
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Inset
+Fra:1 Mem:71.50M (Peak 71.50M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Bezel
+Fra:1 Mem:71.50M (Peak 71.50M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Cap
+Fra:1 Mem:71.50M (Peak 71.51M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Mount
+Fra:1 Mem:71.55M (Peak 71.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Label
+Fra:1 Mem:71.54M (Peak 71.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Boss
+Fra:1 Mem:71.54M (Peak 71.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Pivot.Ball
+Fra:1 Mem:71.55M (Peak 71.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Plate
+Fra:1 Mem:71.59M (Peak 71.59M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Socket
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Cap
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key5.Cap
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Badge
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Cradle
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Cup
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Neck
+Fra:1 Mem:71.62M (Peak 71.62M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cord
+Fra:1 Mem:71.62M (Peak 71.62M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:71.78M (Peak 71.78M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:71.82M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_102.png
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_34.png
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialADU.png
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Vehicle.png
+Fra:1 Mem:71.71M (Peak 71.82M) | Time:00:00.09 | Mem:0.22M, Peak:0.22M | Scene, ViewLayer | Updating Images | Loading Print_101.png
+Fra:1 Mem:71.49M (Peak 71.82M) | Time:00:00.09 | Mem:0.43M, Peak:0.43M | Scene, ViewLayer | Updating Images | Loading Side.png
+Fra:1 Mem:77.20M (Peak 77.20M) | Time:00:00.09 | Mem:0.64M, Peak:0.64M | Scene, ViewLayer | Updating Images | Loading View.png
+Fra:1 Mem:79.05M (Peak 79.27M) | Time:00:00.09 | Mem:0.85M, Peak:0.85M | Scene, ViewLayer | Updating Images | Loading Print_35.png
+Fra:1 Mem:79.05M (Peak 79.27M) | Time:00:00.09 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Images | Loading Print_100.png
+Fra:1 Mem:79.05M (Peak 79.27M) | Time:00:00.09 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Images | Loading Print_36.png
+Fra:1 Mem:80.66M (Peak 80.66M) | Time:00:00.09 | Mem:1.21M, Peak:1.21M | Scene, ViewLayer | Updating Images | Loading Print_99.png
+Fra:1 Mem:86.54M (Peak 87.39M) | Time:00:00.09 | Mem:2.21M, Peak:2.21M | Scene, ViewLayer | Updating Images | Loading Print_37.png
+Fra:1 Mem:85.53M (Peak 87.39M) | Time:00:00.09 | Mem:3.21M, Peak:3.21M | Scene, ViewLayer | Updating Images | Loading Print_38.png
+Fra:1 Mem:85.52M (Peak 87.39M) | Time:00:00.09 | Mem:3.36M, Peak:3.36M | Scene, ViewLayer | Updating Images | Loading Print_98.png
+Fra:1 Mem:83.79M (Peak 87.39M) | Time:00:00.09 | Mem:4.50M, Peak:4.50M | Scene, ViewLayer | Updating Images | Loading Print_39.png
+Fra:1 Mem:85.93M (Peak 87.39M) | Time:00:00.10 | Mem:6.91M, Peak:6.91M | Scene, ViewLayer | Updating Images | Loading Print_40.png
+Fra:1 Mem:85.78M (Peak 87.39M) | Time:00:00.10 | Mem:7.06M, Peak:7.06M | Scene, ViewLayer | Updating Images | Loading Print_42.png
+Fra:1 Mem:85.78M (Peak 87.39M) | Time:00:00.10 | Mem:8.32M, Peak:8.32M | Scene, ViewLayer | Updating Images | Loading Print_43.png
+Fra:1 Mem:85.78M (Peak 87.39M) | Time:00:00.10 | Mem:8.46M, Peak:8.46M | Scene, ViewLayer | Updating Images | Loading Print_44.png
+Fra:1 Mem:85.62M (Peak 87.39M) | Time:00:00.10 | Mem:8.46M, Peak:8.46M | Scene, ViewLayer | Updating Images | Loading Print_45.png
+Fra:1 Mem:85.64M (Peak 87.39M) | Time:00:00.10 | Mem:8.72M, Peak:8.72M | Scene, ViewLayer | Updating Images | Loading Print_97.png
+Fra:1 Mem:85.63M (Peak 87.39M) | Time:00:00.10 | Mem:9.72M, Peak:9.72M | Scene, ViewLayer | Updating Images | Loading Print_46.png
+Fra:1 Mem:85.48M (Peak 87.39M) | Time:00:00.10 | Mem:9.86M, Peak:9.86M | Scene, ViewLayer | Updating Images | Loading Print_47.png
+Fra:1 Mem:85.63M (Peak 87.39M) | Time:00:00.10 | Mem:10.00M, Peak:10.00M | Scene, ViewLayer | Updating Images | Loading Print_48.png
+Fra:1 Mem:85.48M (Peak 87.39M) | Time:00:00.10 | Mem:10.15M, Peak:10.15M | Scene, ViewLayer | Updating Images | Loading Print_49.png
+Fra:1 Mem:85.44M (Peak 87.39M) | Time:00:00.10 | Mem:10.29M, Peak:10.29M | Scene, ViewLayer | Updating Images | Loading Print_50.png
+Fra:1 Mem:85.43M (Peak 87.39M) | Time:00:00.10 | Mem:11.55M, Peak:11.55M | Scene, ViewLayer | Updating Images | Loading Print_51.png
+Fra:1 Mem:85.44M (Peak 87.39M) | Time:00:00.10 | Mem:11.70M, Peak:11.70M | Scene, ViewLayer | Updating Images | Loading Print_52.png
+Fra:1 Mem:85.29M (Peak 87.39M) | Time:00:00.10 | Mem:11.84M, Peak:11.84M | Scene, ViewLayer | Updating Images | Loading Print_53.png
+Fra:1 Mem:85.13M (Peak 87.39M) | Time:00:00.10 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Updating Images | Loading Print_96.png
+Fra:1 Mem:85.63M (Peak 87.39M) | Time:00:00.10 | Mem:12.14M, Peak:12.14M | Scene, ViewLayer | Updating Images | Loading Print_54.png
+Fra:1 Mem:85.48M (Peak 87.39M) | Time:00:00.10 | Mem:12.28M, Peak:12.28M | Scene, ViewLayer | Updating Images | Loading Print_55.png
+Fra:1 Mem:85.39M (Peak 87.39M) | Time:00:00.10 | Mem:12.42M, Peak:12.42M | Scene, ViewLayer | Updating Images | Loading Print_56.png
+Fra:1 Mem:86.12M (Peak 87.39M) | Time:00:00.10 | Mem:12.48M, Peak:12.48M | Scene, ViewLayer | Updating Images | Loading Print_57.png
+Fra:1 Mem:87.15M (Peak 87.39M) | Time:00:00.10 | Mem:12.70M, Peak:12.70M | Scene, ViewLayer | Updating Images | Loading Print_95.png
+Fra:1 Mem:86.83M (Peak 87.39M) | Time:00:00.10 | Mem:13.18M, Peak:13.18M | Scene, ViewLayer | Updating Images | Loading Print_58.png
+Fra:1 Mem:86.83M (Peak 87.39M) | Time:00:00.10 | Mem:13.18M, Peak:13.18M | Scene, ViewLayer | Updating Images | Loading Print_59.png
+Fra:1 Mem:86.65M (Peak 87.39M) | Time:00:00.10 | Mem:13.36M, Peak:13.36M | Scene, ViewLayer | Updating Images | Loading Print_60.png
+Fra:1 Mem:87.05M (Peak 87.39M) | Time:00:00.10 | Mem:13.54M, Peak:13.54M | Scene, ViewLayer | Updating Images | Loading Print_61.png
+Fra:1 Mem:87.30M (Peak 87.39M) | Time:00:00.10 | Mem:13.72M, Peak:13.72M | Scene, ViewLayer | Updating Images | Loading Print_62.png
+Fra:1 Mem:87.31M (Peak 87.39M) | Time:00:00.10 | Mem:13.92M, Peak:13.92M | Scene, ViewLayer | Updating Images | Loading Print_63.png
+Fra:1 Mem:87.41M (Peak 87.41M) | Time:00:00.10 | Mem:13.97M, Peak:13.97M | Scene, ViewLayer | Updating Images | Loading Print_64.png
+Fra:1 Mem:87.71M (Peak 87.71M) | Time:00:00.10 | Mem:14.15M, Peak:14.15M | Scene, ViewLayer | Updating Images | Loading Print_65.png
+Fra:1 Mem:87.71M (Peak 87.71M) | Time:00:00.10 | Mem:14.20M, Peak:14.20M | Scene, ViewLayer | Updating Images | Loading Print_66.png
+Fra:1 Mem:87.70M (Peak 87.71M) | Time:00:00.10 | Mem:14.26M, Peak:14.26M | Scene, ViewLayer | Updating Images | Loading Print_67.png
+Fra:1 Mem:87.70M (Peak 87.71M) | Time:00:00.10 | Mem:14.43M, Peak:14.43M | Scene, ViewLayer | Updating Images | Loading Print_69.png
+Fra:1 Mem:87.51M (Peak 87.71M) | Time:00:00.10 | Mem:14.43M, Peak:14.43M | Scene, ViewLayer | Updating Images | Loading Print_70.png
+Fra:1 Mem:87.52M (Peak 87.71M) | Time:00:00.10 | Mem:14.61M, Peak:14.61M | Scene, ViewLayer | Updating Images | Loading Print_71.png
+Fra:1 Mem:87.51M (Peak 87.71M) | Time:00:00.10 | Mem:14.66M, Peak:14.66M | Scene, ViewLayer | Updating Images | Loading Print_72.png
+Fra:1 Mem:87.96M (Peak 87.96M) | Time:00:00.10 | Mem:14.72M, Peak:14.72M | Scene, ViewLayer | Updating Images | Loading Print_73.png
+Fra:1 Mem:87.83M (Peak 87.96M) | Time:00:00.10 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Images | Loading Print_74.png
+Fra:1 Mem:85.82M (Peak 87.96M) | Time:00:00.10 | Mem:15.15M, Peak:15.15M | Scene, ViewLayer | Updating Images | Loading Print_94.png
+Fra:1 Mem:85.76M (Peak 87.96M) | Time:00:00.10 | Mem:15.20M, Peak:15.20M | Scene, ViewLayer | Updating Images | Loading Print_75.png
+Fra:1 Mem:85.75M (Peak 87.96M) | Time:00:00.10 | Mem:17.05M, Peak:17.05M | Scene, ViewLayer | Updating Images | Loading Print_76.png
+Fra:1 Mem:85.75M (Peak 87.96M) | Time:00:00.10 | Mem:17.11M, Peak:17.11M | Scene, ViewLayer | Updating Images | Loading Print_77.png
+Fra:1 Mem:86.02M (Peak 87.96M) | Time:00:00.10 | Mem:17.16M, Peak:17.16M | Scene, ViewLayer | Updating Images | Loading Print_78.png
+Fra:1 Mem:86.25M (Peak 87.96M) | Time:00:00.10 | Mem:17.22M, Peak:17.22M | Scene, ViewLayer | Updating Images | Loading Print_79.png
+Fra:1 Mem:86.19M (Peak 87.96M) | Time:00:00.10 | Mem:17.27M, Peak:17.27M | Scene, ViewLayer | Updating Images | Loading Print_80.png
+Fra:1 Mem:86.45M (Peak 87.96M) | Time:00:00.10 | Mem:17.32M, Peak:17.32M | Scene, ViewLayer | Updating Images | Loading Print_81.png
+Fra:1 Mem:86.39M (Peak 87.96M) | Time:00:00.10 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Images | Loading Print_82.png
+Fra:1 Mem:86.67M (Peak 87.96M) | Time:00:00.10 | Mem:17.43M, Peak:17.43M | Scene, ViewLayer | Updating Images | Loading Print_83.png
+Fra:1 Mem:86.78M (Peak 87.96M) | Time:00:00.10 | Mem:17.50M, Peak:17.50M | Scene, ViewLayer | Updating Images | Loading Print_84.png
+Fra:1 Mem:86.90M (Peak 87.96M) | Time:00:00.10 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Images | Loading Print_85.png
+Fra:1 Mem:86.86M (Peak 87.96M) | Time:00:00.10 | Mem:17.67M, Peak:17.67M | Scene, ViewLayer | Updating Images | Loading Print_86.png
+Fra:1 Mem:86.75M (Peak 87.96M) | Time:00:00.10 | Mem:17.84M, Peak:17.84M | Scene, ViewLayer | Updating Images | Loading Print_88.png
+Fra:1 Mem:86.79M (Peak 87.96M) | Time:00:00.10 | Mem:17.84M, Peak:17.84M | Scene, ViewLayer | Updating Images | Loading Print_89.png
+Fra:1 Mem:86.89M (Peak 87.96M) | Time:00:00.10 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Images | Loading Print_90.png
+Fra:1 Mem:86.89M (Peak 87.96M) | Time:00:00.10 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Images | Loading Print_91.png
+Fra:1 Mem:86.88M (Peak 87.96M) | Time:00:00.10 | Mem:17.94M, Peak:17.94M | Scene, ViewLayer | Updating Images | Loading Print_92.png
+Fra:1 Mem:86.81M (Peak 87.96M) | Time:00:00.10 | Mem:18.01M, Peak:18.01M | Scene, ViewLayer | Updating Images | Loading Print_93.png
+Fra:1 Mem:65.85M (Peak 87.96M) | Time:00:00.12 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:65.85M (Peak 87.96M) | Time:00:00.12 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:65.85M (Peak 87.96M) | Time:00:00.12 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:65.85M (Peak 87.96M) | Time:00:00.12 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:66.00M (Peak 87.96M) | Time:00:00.12 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:66.17M (Peak 87.96M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:66.17M (Peak 87.96M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:66.18M (Peak 87.96M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:66.18M (Peak 87.96M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:66.18M (Peak 87.96M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:66.51M (Peak 87.96M) | Time:00:00.12 | Mem:19.65M, Peak:19.65M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Slot_Edge 3/19 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Ridge_ABS 7/19 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Blade_Edge 12/35 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH 0%
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.92M, Peak:19.92M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH 0%
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.92M, Peak:19.92M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.93M, Peak:19.93M | Scene, ViewLayer | Updating Geometry BVH Hub_Al 13/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.95M, Peak:19.95M | Scene, ViewLayer | Updating Geometry BVH Lens_Glass 14/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.96M, Peak:19.96M | Scene, ViewLayer | Updating Geometry BVH Cup_ABS 58/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.97M, Peak:19.97M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory 15/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:19.98M, Peak:19.98M | Scene, ViewLayer | Updating Geometry BVH Guard_ABS 16/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.02M, Peak:20.02M | Scene, ViewLayer | Updating Geometry BVH Case_ABS 17/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.03M, Peak:20.03M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensSmoke 19/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.07M, Peak:20.08M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensRed 20/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.10M, Peak:20.11M | Scene, ViewLayer | Updating Geometry BVH Arc_Ivory 21/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.11M, Peak:20.11M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.004 22/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.11M, Peak:20.11M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.001 24/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.13M, Peak:20.13M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.001 23/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.16M, Peak:20.17M | Scene, ViewLayer | Updating Geometry BVH Cap_Amber 56/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.16M, Peak:20.17M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.002 27/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.17M, Peak:20.17M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.001 29/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.17M, Peak:20.17M | Scene, ViewLayer | Updating Geometry BVH Cap_Mushroom.001 30/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.19M, Peak:20.19M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber 31/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.21M, Peak:20.21M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.001 32/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.21M, Peak:20.22M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.002 33/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.21M, Peak:20.22M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.003 34/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.23M, Peak:20.23M | Scene, ViewLayer | Updating Geometry BVH Slit_Rubber 35/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.25M, Peak:20.25M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.001 36/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.32M, Peak:20.32M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.002 37/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.36M, Peak:20.36M | Scene, ViewLayer | Updating Geometry BVH Base_ABS 38/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.42M, Peak:20.42M | Scene, ViewLayer | Updating Geometry BVH Legend_Al 39/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.43M, Peak:20.45M | Scene, ViewLayer | Updating Geometry BVH Rocker_Steel 40/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.43M, Peak:20.45M | Scene, ViewLayer | Updating Geometry BVH Housing_Edge 42/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.46M, Peak:20.46M | Scene, ViewLayer | Updating Geometry BVH Housing_Al 43/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.45M, Peak:20.47M | Scene, ViewLayer | Updating Geometry BVH Housing_Chrome 44/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.50M, Peak:20.50M | Scene, ViewLayer | Updating Geometry BVH Socket_ABS.001 54/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.54M, Peak:20.55M | Scene, ViewLayer | Updating Geometry BVH Boss_Al 53/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.55M, Peak:20.55M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.006 45/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.57M, Peak:20.57M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.003 46/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.60M, Peak:20.60M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.003 47/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.62M, Peak:20.62M | Scene, ViewLayer | Updating Geometry BVH Seat_Chrome 52/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.63M, Peak:20.63M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.002 50/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.65M, Peak:20.65M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.004 49/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.71M, Peak:20.71M | Scene, ViewLayer | Updating Geometry BVH Rim_Chrome 51/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.96M) | Time:00:00.12 | Mem:20.77M, Peak:20.80M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:66.46M (Peak 87.96M) | Time:00:00.12 | Mem:20.77M, Peak:20.80M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:66.46M (Peak 87.96M) | Time:00:00.13 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:66.46M (Peak 87.96M) | Time:00:00.13 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.16M, Peak:24.16M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.25M, Peak:24.25M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:67.58M (Peak 87.96M) | Time:00:00.13 | Mem:24.25M, Peak:24.25M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:67.61M (Peak 87.96M) | Time:00:00.13 | Mem:24.27M, Peak:24.27M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:67.61M (Peak 87.96M) | Time:00:00.13 | Mem:24.27M, Peak:24.27M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:67.61M (Peak 87.96M) | Time:00:00.13 | Mem:24.19M, Peak:24.27M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:67.61M (Peak 87.96M) | Time:00:00.13 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:67.61M (Peak 87.96M) | Time:00:00.13 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:67.63M (Peak 87.96M) | Time:00:00.13 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:67.63M (Peak 87.96M) | Time:00:00.13 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Sample 0/6
+Fra:1 Mem:251.45M (Peak 251.45M) | Time:00:01.03 | Remaining:00:04.48 | Mem:207.98M, Peak:207.98M | Scene, ViewLayer | Sample 1/6
+Fra:1 Mem:328.79M (Peak 444.81M) | Time:00:21.19 | Mem:207.98M, Peak:207.98M | Scene, ViewLayer | Sample 6/6
+Fra:1 Mem:328.79M (Peak 444.81M) | Time:00:21.19 | Mem:207.98M, Peak:207.98M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\taehun\Documents\ChatGPT\rail-simulator\Rail-Simulator-Assets\renders\Front.png'
+Time: 00:21.55 (Saving: 00:00.33)
+
+Fra:1 Mem:69.96M (Peak 69.96M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Spine
+Fra:1 Mem:69.96M (Peak 69.96M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Kick
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Case
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Bolt
+Fra:1 Mem:69.98M (Peak 69.98M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Slot
+Fra:1 Mem:69.98M (Peak 69.98M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Case
+Fra:1 Mem:69.98M (Peak 69.98M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Access.Door
+Fra:1 Mem:69.99M (Peak 69.99M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Case
+Fra:1 Mem:69.99M (Peak 69.99M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Access.Door
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Sheet
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Hinge
+Fra:1 Mem:70.01M (Peak 70.01M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Footplate2
+Fra:1 Mem:70.06M (Peak 70.06M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Pad
+Fra:1 Mem:70.15M (Peak 70.15M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Ridge
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Apron
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.CenterLip
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Fascia
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Rail
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Serial
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Divider
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Lip
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Scale
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Tag
+Fra:1 Mem:70.25M (Peak 70.25M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Scale
+Fra:1 Mem:70.25M (Peak 70.25M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Scale
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Seal
+Fra:1 Mem:70.29M (Peak 70.29M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Lip
+Fra:1 Mem:70.32M (Peak 70.32M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Scale
+Fra:1 Mem:70.32M (Peak 70.32M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Needle.Blade
+Fra:1 Mem:70.34M (Peak 70.34M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Lens
+Fra:1 Mem:70.35M (Peak 70.35M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Seal
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Recess
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Needle.Blade
+Fra:1 Mem:70.41M (Peak 70.41M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Lens
+Fra:1 Mem:70.44M (Peak 70.44M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.BCNeedle.Blade
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Rim
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Screen
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Key
+Fra:1 Mem:70.46M (Peak 70.46M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Guard
+Fra:1 Mem:70.48M (Peak 70.48M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Enclosure
+Fra:1 Mem:70.49M (Peak 70.50M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Gasket
+Fra:1 Mem:70.50M (Peak 70.50M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Screen
+Fra:1 Mem:70.51M (Peak 70.51M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingFrame.Cabinet
+Fra:1 Mem:70.52M (Peak 70.52M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Enclosure
+Fra:1 Mem:70.52M (Peak 70.52M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Gasket
+Fra:1 Mem:70.53M (Peak 70.53M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxMonitor.Screen
+Fra:1 Mem:70.53M (Peak 70.53M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Enclosure
+Fra:1 Mem:70.53M (Peak 70.53M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Gasket
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | TrainingScreen.Screen
+Fra:1 Mem:70.55M (Peak 70.55M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank.Plate
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank2.Plate
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Rim
+Fra:1 Mem:70.57M (Peak 70.57M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp2.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp3.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp4.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp5.Legend
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Emitter
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp7.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp8.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp9.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp10.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp11.Emitter
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp11.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp12.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp13.Legend
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp14.Legend
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Plate
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Name
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Normal
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Cap
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Index
+Fra:1 Mem:70.60M (Peak 70.60M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Nut
+Fra:1 Mem:70.61M (Peak 70.61M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Bezel
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Post
+Fra:1 Mem:70.64M (Peak 70.64M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap.Arc
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EPanDS
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Cabinet
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Tray
+Fra:1 Mem:70.72M (Peak 70.72M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Pull
+Fra:1 Mem:70.73M (Peak 70.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Face.Panel
+Fra:1 Mem:70.73M (Peak 70.73M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Panel
+Fra:1 Mem:70.74M (Peak 70.74M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Seal
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Inset
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Seal
+Fra:1 Mem:70.76M (Peak 70.76M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Nut
+Fra:1 Mem:70.78M (Peak 70.78M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Bezel
+Fra:1 Mem:70.79M (Peak 70.79M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Post
+Fra:1 Mem:70.80M (Peak 70.80M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Label
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Bezel
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Label
+Fra:1 Mem:70.84M (Peak 70.84M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Bezel
+Fra:1 Mem:70.85M (Peak 70.85M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Label
+Fra:1 Mem:70.88M (Peak 70.88M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Bezel
+Fra:1 Mem:70.88M (Peak 70.88M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Label
+Fra:1 Mem:70.90M (Peak 70.90M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Bezel
+Fra:1 Mem:70.91M (Peak 70.91M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Label
+Fra:1 Mem:70.91M (Peak 70.91M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Bezel
+Fra:1 Mem:70.94M (Peak 70.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Label
+Fra:1 Mem:70.94M (Peak 70.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Bezel
+Fra:1 Mem:70.95M (Peak 70.95M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Cap
+Fra:1 Mem:70.97M (Peak 70.97M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Label
+Fra:1 Mem:70.98M (Peak 70.98M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent2
+Fra:1 Mem:70.98M (Peak 70.98M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent4
+Fra:1 Mem:70.98M (Peak 70.98M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent5
+Fra:1 Mem:70.99M (Peak 70.99M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Plate
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Surround
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Display
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Slit
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num2
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band2
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band3
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num4
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band4
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num7
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band7
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text3
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text4
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text5
+Fra:1 Mem:71.03M (Peak 71.03M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.Well
+Fra:1 Mem:71.04M (Peak 71.04M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Base
+Fra:1 Mem:71.04M (Peak 71.04M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Rocker
+Fra:1 Mem:71.04M (Peak 71.04M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Mark
+Fra:1 Mem:71.06M (Peak 71.06M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Deck
+Fra:1 Mem:71.07M (Peak 71.07M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing
+Fra:1 Mem:71.07M (Peak 71.07M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing2
+Fra:1 Mem:71.10M (Peak 71.10M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Arm
+Fra:1 Mem:71.11M (Peak 71.11M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Grip
+Fra:1 Mem:71.12M (Peak 71.12M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch2
+Fra:1 Mem:71.13M (Peak 71.13M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch3
+Fra:1 Mem:71.13M (Peak 71.13M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Deck
+Fra:1 Mem:71.15M (Peak 71.15M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Housing3
+Fra:1 Mem:71.15M (Peak 71.15M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Arm
+Fra:1 Mem:71.17M (Peak 71.17M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Ball
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Main.Plate
+Fra:1 Mem:71.20M (Peak 71.20M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Nut
+Fra:1 Mem:71.21M (Peak 71.21M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Inset
+Fra:1 Mem:71.23M (Peak 71.23M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Bezel
+Fra:1 Mem:71.23M (Peak 71.23M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Label
+Fra:1 Mem:71.25M (Peak 71.25M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Bezel
+Fra:1 Mem:71.25M (Peak 71.25M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Label
+Fra:1 Mem:71.27M (Peak 71.27M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Bezel
+Fra:1 Mem:71.28M (Peak 71.28M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Bezel
+Fra:1 Mem:71.28M (Peak 71.28M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Label
+Fra:1 Mem:71.28M (Peak 71.28M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Plate
+Fra:1 Mem:71.30M (Peak 71.30M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Nut
+Fra:1 Mem:71.32M (Peak 71.32M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Post
+Fra:1 Mem:71.32M (Peak 71.32M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark
+Fra:1 Mem:71.34M (Peak 71.34M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Post2
+Fra:1 Mem:71.35M (Peak 71.35M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark3
+Fra:1 Mem:71.36M (Peak 71.36M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark4
+Fra:1 Mem:71.36M (Peak 71.36M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Knob.Dial
+Fra:1 Mem:71.38M (Peak 71.38M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Knob.Line
+Fra:1 Mem:71.38M (Peak 71.38M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Light
+Fra:1 Mem:71.39M (Peak 71.39M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark
+Fra:1 Mem:71.40M (Peak 71.40M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Light2
+Fra:1 Mem:71.40M (Peak 71.40M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark2
+Fra:1 Mem:71.41M (Peak 71.41M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Lever
+Fra:1 Mem:71.42M (Peak 71.42M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Boss
+Fra:1 Mem:71.42M (Peak 71.42M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Plate
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Pivot.Lever
+Fra:1 Mem:71.44M (Peak 71.44M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Name
+Fra:1 Mem:71.45M (Peak 71.45M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Plate
+Fra:1 Mem:71.46M (Peak 71.46M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Socket
+Fra:1 Mem:71.46M (Peak 71.46M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Label
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Seal
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Inset
+Fra:1 Mem:71.49M (Peak 71.49M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Cap
+Fra:1 Mem:71.52M (Peak 71.52M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Mount
+Fra:1 Mem:71.52M (Peak 71.52M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Label2
+Fra:1 Mem:71.53M (Peak 71.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Boss
+Fra:1 Mem:71.53M (Peak 71.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.RadioSupport
+Fra:1 Mem:71.53M (Peak 71.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Case
+Fra:1 Mem:71.53M (Peak 71.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Plate
+Fra:1 Mem:71.55M (Peak 71.55M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Socket
+Fra:1 Mem:71.56M (Peak 71.56M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Cap
+Fra:1 Mem:71.60M (Peak 71.60M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key5.Cap
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Badge
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Cradle
+Fra:1 Mem:71.61M (Peak 71.61M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Neck
+Fra:1 Mem:71.62M (Peak 71.62M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cord
+Fra:1 Mem:71.74M (Peak 71.74M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:71.82M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:71.82M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_102.png
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_34.png
+Fra:1 Mem:68.63M (Peak 71.82M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Vehicle.png
+Fra:1 Mem:77.84M (Peak 77.84M) | Time:00:00.09 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Images | Loading Side.png
+Fra:1 Mem:77.62M (Peak 77.84M) | Time:00:00.09 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Images | Loading View.png
+Fra:1 Mem:80.37M (Peak 80.37M) | Time:00:00.09 | Mem:0.47M, Peak:0.47M | Scene, ViewLayer | Updating Images | Loading Print_35.png
+Fra:1 Mem:80.30M (Peak 80.37M) | Time:00:00.09 | Mem:0.68M, Peak:0.68M | Scene, ViewLayer | Updating Images | Loading Print_36.png
+Fra:1 Mem:81.72M (Peak 81.72M) | Time:00:00.09 | Mem:0.96M, Peak:0.96M | Scene, ViewLayer | Updating Images | Loading Print_37.png
+Fra:1 Mem:83.61M (Peak 83.73M) | Time:00:00.09 | Mem:2.23M, Peak:2.23M | Scene, ViewLayer | Updating Images | Loading Print_38.png
+Fra:1 Mem:83.75M (Peak 83.76M) | Time:00:00.09 | Mem:3.23M, Peak:3.23M | Scene, ViewLayer | Updating Images | Loading Print_39.png
+Fra:1 Mem:82.75M (Peak 83.76M) | Time:00:00.09 | Mem:3.37M, Peak:3.37M | Scene, ViewLayer | Updating Images | Loading Print_40.png
+Fra:1 Mem:82.74M (Peak 83.76M) | Time:00:00.09 | Mem:4.37M, Peak:4.37M | Scene, ViewLayer | Updating Images | Loading Print_41.png
+Fra:1 Mem:83.20M (Peak 84.04M) | Time:00:00.09 | Mem:5.51M, Peak:5.51M | Scene, ViewLayer | Updating Images | Loading Print_42.png
+Fra:1 Mem:83.20M (Peak 84.04M) | Time:00:00.09 | Mem:5.51M, Peak:5.51M | Scene, ViewLayer | Updating Images | Loading Print_43.png
+Fra:1 Mem:83.31M (Peak 84.04M) | Time:00:00.09 | Mem:5.68M, Peak:5.68M | Scene, ViewLayer | Updating Images | Loading Print_101.png
+Fra:1 Mem:82.17M (Peak 84.04M) | Time:00:00.09 | Mem:5.82M, Peak:5.82M | Scene, ViewLayer | Updating Images | Loading Print_44.png
+Fra:1 Mem:83.44M (Peak 84.04M) | Time:00:00.09 | Mem:5.82M, Peak:5.82M | Scene, ViewLayer | Updating Images | Loading Print_45.png
+Fra:1 Mem:83.43M (Peak 84.04M) | Time:00:00.09 | Mem:6.82M, Peak:6.82M | Scene, ViewLayer | Updating Images | Loading Print_46.png
+Fra:1 Mem:84.44M (Peak 84.84M) | Time:00:00.09 | Mem:6.96M, Peak:6.96M | Scene, ViewLayer | Updating Images | Loading Print_47.png
+Fra:1 Mem:84.58M (Peak 84.84M) | Time:00:00.09 | Mem:7.96M, Peak:7.96M | Scene, ViewLayer | Updating Images | Loading Print_48.png
+Fra:1 Mem:84.73M (Peak 84.84M) | Time:00:00.09 | Mem:8.11M, Peak:8.11M | Scene, ViewLayer | Updating Images | Loading Print_49.png
+Fra:1 Mem:84.57M (Peak 84.84M) | Time:00:00.09 | Mem:8.25M, Peak:8.25M | Scene, ViewLayer | Updating Images | Loading Print_50.png
+Fra:1 Mem:85.02M (Peak 85.02M) | Time:00:00.09 | Mem:8.42M, Peak:8.42M | Scene, ViewLayer | Updating Images | Loading Print_100.png
+Fra:1 Mem:84.87M (Peak 85.02M) | Time:00:00.09 | Mem:8.56M, Peak:8.56M | Scene, ViewLayer | Updating Images | Loading Print_51.png
+Fra:1 Mem:84.86M (Peak 85.02M) | Time:00:00.09 | Mem:8.70M, Peak:8.70M | Scene, ViewLayer | Updating Images | Loading Print_52.png
+Fra:1 Mem:84.71M (Peak 85.02M) | Time:00:00.09 | Mem:8.84M, Peak:8.84M | Scene, ViewLayer | Updating Images | Loading Print_53.png
+Fra:1 Mem:84.71M (Peak 85.02M) | Time:00:00.09 | Mem:8.99M, Peak:8.99M | Scene, ViewLayer | Updating Images | Loading Print_54.png
+Fra:1 Mem:83.73M (Peak 85.02M) | Time:00:00.09 | Mem:10.25M, Peak:10.25M | Scene, ViewLayer | Updating Images | Loading Print_55.png
+Fra:1 Mem:83.58M (Peak 85.02M) | Time:00:00.09 | Mem:10.39M, Peak:10.39M | Scene, ViewLayer | Updating Images | Loading Print_56.png
+Fra:1 Mem:86.67M (Peak 86.67M) | Time:00:00.09 | Mem:10.54M, Peak:10.54M | Scene, ViewLayer | Updating Images | Loading Print_57.png
+Fra:1 Mem:85.83M (Peak 86.67M) | Time:00:00.09 | Mem:10.60M, Peak:10.60M | Scene, ViewLayer | Updating Images | Loading Print_58.png
+Fra:1 Mem:85.76M (Peak 86.67M) | Time:00:00.09 | Mem:10.66M, Peak:10.66M | Scene, ViewLayer | Updating Images | Loading Print_59.png
+Fra:1 Mem:86.33M (Peak 86.67M) | Time:00:00.09 | Mem:11.92M, Peak:11.92M | Scene, ViewLayer | Updating Images | Loading Print_60.png
+Fra:1 Mem:86.29M (Peak 86.67M) | Time:00:00.10 | Mem:12.13M, Peak:12.13M | Scene, ViewLayer | Updating Images | Loading Print_61.png
+Fra:1 Mem:87.33M (Peak 87.33M) | Time:00:00.10 | Mem:12.51M, Peak:12.51M | Scene, ViewLayer | Updating Images | Loading Print_99.png
+Fra:1 Mem:87.20M (Peak 87.33M) | Time:00:00.10 | Mem:12.69M, Peak:12.69M | Scene, ViewLayer | Updating Images | Loading Print_62.png
+Fra:1 Mem:85.34M (Peak 87.33M) | Time:00:00.10 | Mem:12.74M, Peak:12.74M | Scene, ViewLayer | Updating Images | Loading Print_63.png
+Fra:1 Mem:85.09M (Peak 87.33M) | Time:00:00.10 | Mem:12.97M, Peak:12.97M | Scene, ViewLayer | Updating Images | Loading Print_64.png
+Fra:1 Mem:85.09M (Peak 87.33M) | Time:00:00.10 | Mem:12.97M, Peak:12.97M | Scene, ViewLayer | Updating Images | Loading Print_65.png
+Fra:1 Mem:84.90M (Peak 87.33M) | Time:00:00.10 | Mem:13.15M, Peak:13.15M | Scene, ViewLayer | Updating Images | Loading Print_66.png
+Fra:1 Mem:84.71M (Peak 87.33M) | Time:00:00.10 | Mem:13.32M, Peak:13.32M | Scene, ViewLayer | Updating Images | Loading Print_67.png
+Fra:1 Mem:84.53M (Peak 87.33M) | Time:00:00.10 | Mem:13.50M, Peak:13.50M | Scene, ViewLayer | Updating Images | Loading Print_68.png
+Fra:1 Mem:84.54M (Peak 87.33M) | Time:00:00.10 | Mem:13.50M, Peak:13.50M | Scene, ViewLayer | Updating Images | Loading Print_69.png
+Fra:1 Mem:84.86M (Peak 87.33M) | Time:00:00.10 | Mem:15.36M, Peak:15.36M | Scene, ViewLayer | Updating Images | Loading Print_70.png
+Fra:1 Mem:85.02M (Peak 87.33M) | Time:00:00.10 | Mem:15.53M, Peak:15.53M | Scene, ViewLayer | Updating Images | Loading Print_71.png
+Fra:1 Mem:84.67M (Peak 87.33M) | Time:00:00.10 | Mem:15.87M, Peak:15.87M | Scene, ViewLayer | Updating Images | Loading Print_72.png
+Fra:1 Mem:84.67M (Peak 87.33M) | Time:00:00.10 | Mem:16.02M, Peak:16.02M | Scene, ViewLayer | Updating Images | Loading Print_98.png
+Fra:1 Mem:84.94M (Peak 87.33M) | Time:00:00.10 | Mem:16.07M, Peak:16.07M | Scene, ViewLayer | Updating Images | Loading Print_73.png
+Fra:1 Mem:85.09M (Peak 87.33M) | Time:00:00.10 | Mem:16.18M, Peak:16.18M | Scene, ViewLayer | Updating Images | Loading Print_74.png
+Fra:1 Mem:85.14M (Peak 87.33M) | Time:00:00.10 | Mem:16.18M, Peak:16.18M | Scene, ViewLayer | Updating Images | Loading Print_75.png
+Fra:1 Mem:85.62M (Peak 87.33M) | Time:00:00.10 | Mem:16.34M, Peak:16.34M | Scene, ViewLayer | Updating Images | Loading Print_77.png
+Fra:1 Mem:85.51M (Peak 87.33M) | Time:00:00.10 | Mem:16.39M, Peak:16.39M | Scene, ViewLayer | Updating Images | Loading Print_78.png
+Fra:1 Mem:85.57M (Peak 87.33M) | Time:00:00.10 | Mem:16.44M, Peak:16.44M | Scene, ViewLayer | Updating Images | Loading Print_79.png
+Fra:1 Mem:85.56M (Peak 87.33M) | Time:00:00.10 | Mem:16.49M, Peak:16.49M | Scene, ViewLayer | Updating Images | Loading Print_80.png
+Fra:1 Mem:85.62M (Peak 87.33M) | Time:00:00.10 | Mem:16.49M, Peak:16.49M | Scene, ViewLayer | Updating Images | Loading Print_81.png
+Fra:1 Mem:85.62M (Peak 87.33M) | Time:00:00.10 | Mem:16.55M, Peak:16.55M | Scene, ViewLayer | Updating Images | Loading Print_82.png
+Fra:1 Mem:85.68M (Peak 87.33M) | Time:00:00.10 | Mem:16.60M, Peak:16.60M | Scene, ViewLayer | Updating Images | Loading Print_83.png
+Fra:1 Mem:85.62M (Peak 87.33M) | Time:00:00.10 | Mem:16.65M, Peak:16.65M | Scene, ViewLayer | Updating Images | Loading Print_84.png
+Fra:1 Mem:85.95M (Peak 87.33M) | Time:00:00.10 | Mem:16.72M, Peak:16.72M | Scene, ViewLayer | Updating Images | Loading Print_85.png
+Fra:1 Mem:85.68M (Peak 87.33M) | Time:00:00.10 | Mem:16.97M, Peak:16.97M | Scene, ViewLayer | Updating Images | Loading Print_97.png
+Fra:1 Mem:85.68M (Peak 87.33M) | Time:00:00.10 | Mem:17.04M, Peak:17.04M | Scene, ViewLayer | Updating Images | Loading Print_86.png
+Fra:1 Mem:86.10M (Peak 87.33M) | Time:00:00.10 | Mem:17.07M, Peak:17.07M | Scene, ViewLayer | Updating Images | Loading Print_87.png
+Fra:1 Mem:86.49M (Peak 87.33M) | Time:00:00.10 | Mem:17.17M, Peak:17.17M | Scene, ViewLayer | Updating Images | Loading Print_88.png
+Fra:1 Mem:86.77M (Peak 87.33M) | Time:00:00.10 | Mem:17.30M, Peak:17.30M | Scene, ViewLayer | Updating Images | Loading Print_89.png
+Fra:1 Mem:86.74M (Peak 87.33M) | Time:00:00.10 | Mem:17.30M, Peak:17.30M | Scene, ViewLayer | Updating Images | Loading Print_90.png
+Fra:1 Mem:86.73M (Peak 87.33M) | Time:00:00.10 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Images | Loading Print_91.png
+Fra:1 Mem:86.69M (Peak 87.33M) | Time:00:00.10 | Mem:17.44M, Peak:17.44M | Scene, ViewLayer | Updating Images | Loading Print_93.png
+Fra:1 Mem:86.91M (Peak 87.33M) | Time:00:00.10 | Mem:17.44M, Peak:17.44M | Scene, ViewLayer | Updating Images | Loading Print_94.png
+Fra:1 Mem:86.93M (Peak 87.33M) | Time:00:00.10 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Images | Loading Print_95.png
+Fra:1 Mem:87.13M (Peak 87.33M) | Time:00:00.10 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Images | Loading Print_96.png
+Fra:1 Mem:65.85M (Peak 87.33M) | Time:00:00.11 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:65.85M (Peak 87.33M) | Time:00:00.11 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:65.85M (Peak 87.33M) | Time:00:00.11 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:65.85M (Peak 87.33M) | Time:00:00.11 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:66.00M (Peak 87.33M) | Time:00:00.11 | Mem:19.47M, Peak:19.47M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:66.18M (Peak 87.33M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:66.18M (Peak 87.33M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:66.18M (Peak 87.33M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:66.18M (Peak 87.33M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:66.18M (Peak 87.33M) | Time:00:00.12 | Mem:19.63M, Peak:19.63M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:66.51M (Peak 87.33M) | Time:00:00.12 | Mem:19.65M, Peak:19.65M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Bolt_Al 2/19 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Rail_ABS 8/19 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Blade_Edge 12/20 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH 0%
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.92M, Peak:19.92M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.93M, Peak:19.93M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH 0%
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:19.93M, Peak:19.93M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.00M, Peak:20.01M | Scene, ViewLayer | Updating Geometry BVH Hub_Al 13/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.02M, Peak:20.02M | Scene, ViewLayer | Updating Geometry BVH Lens_Glass 14/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.04M, Peak:20.04M | Scene, ViewLayer | Updating Geometry BVH Cup_ABS 58/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.06M, Peak:20.06M | Scene, ViewLayer | Updating Geometry BVH Cradle_Rubber 57/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.06M, Peak:20.06M | Scene, ViewLayer | Updating Geometry BVH Guard_ABS 16/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.07M, Peak:20.08M | Scene, ViewLayer | Updating Geometry BVH Cap_Amber 56/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.10M, Peak:20.10M | Scene, ViewLayer | Updating Geometry BVH Cap_Milk 55/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.11M, Peak:20.12M | Scene, ViewLayer | Updating Geometry BVH Socket_ABS.001 54/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.10M, Peak:20.12M | Scene, ViewLayer | Updating Geometry BVH Rim_Steel 18/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.12M, Peak:20.12M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensSmoke 19/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.13M, Peak:20.13M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensRed 20/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.19M, Peak:20.19M | Scene, ViewLayer | Updating Geometry BVH Arc_Ivory 21/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.21M, Peak:20.21M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.004 22/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.22M, Peak:20.22M | Scene, ViewLayer | Updating Geometry BVH Cap_CapBlue 25/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.21M, Peak:20.22M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.002 28/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.24M, Peak:20.24M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.001 29/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.30M, Peak:20.31M | Scene, ViewLayer | Updating Geometry BVH Cap_Mushroom.001 30/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.34M, Peak:20.34M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber 31/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.37M, Peak:20.37M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.001 32/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.38M, Peak:20.38M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.002 33/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.42M, Peak:20.42M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.003 34/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Updating Geometry BVH Seat_Chrome 52/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.43M, Peak:20.43M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.001 36/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.44M, Peak:20.44M | Scene, ViewLayer | Updating Geometry BVH Legend_Al 39/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.47M, Peak:20.47M | Scene, ViewLayer | Updating Geometry BVH Base_ABS 38/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.47M, Peak:20.47M | Scene, ViewLayer | Updating Geometry BVH Rocker_Steel 40/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.47M, Peak:20.48M | Scene, ViewLayer | Updating Geometry BVH Rim_Chrome 51/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.48M, Peak:20.48M | Scene, ViewLayer | Updating Geometry BVH Mark_Ivory 41/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.52M, Peak:20.53M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.002 50/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.54M, Peak:20.55M | Scene, ViewLayer | Updating Geometry BVH Housing_Al 43/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.57M, Peak:20.57M | Scene, ViewLayer | Updating Geometry BVH Housing_Chrome 44/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.56M, Peak:20.57M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.003 47/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.56M, Peak:20.57M | Scene, ViewLayer | Updating Geometry BVH Cap_CapGreen.001 48/58 | Building BVH
+Fra:1 Mem:66.45M (Peak 87.33M) | Time:00:00.12 | Mem:20.77M, Peak:20.79M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:66.46M (Peak 87.33M) | Time:00:00.12 | Mem:20.77M, Peak:20.79M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:66.46M (Peak 87.33M) | Time:00:00.12 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:66.46M (Peak 87.33M) | Time:00:00.12 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:23.04M, Peak:23.99M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.16M, Peak:24.16M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.17M, Peak:24.17M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:67.58M (Peak 87.33M) | Time:00:00.12 | Mem:24.25M, Peak:24.25M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:67.59M (Peak 87.33M) | Time:00:00.12 | Mem:24.25M, Peak:24.25M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:67.61M (Peak 87.33M) | Time:00:00.12 | Mem:24.27M, Peak:24.27M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:67.61M (Peak 87.33M) | Time:00:00.12 | Mem:24.27M, Peak:24.27M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:67.61M (Peak 87.33M) | Time:00:00.12 | Mem:24.19M, Peak:24.27M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:67.61M (Peak 87.33M) | Time:00:00.12 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:67.61M (Peak 87.33M) | Time:00:00.12 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:67.63M (Peak 87.33M) | Time:00:00.12 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:67.63M (Peak 87.33M) | Time:00:00.12 | Mem:24.28M, Peak:24.28M | Scene, ViewLayer | Sample 0/6
+Fra:1 Mem:234.75M (Peak 234.75M) | Time:00:00.75 | Remaining:00:03.13 | Mem:191.28M, Peak:191.28M | Scene, ViewLayer | Sample 1/6
+Fra:1 Mem:305.07M (Peak 410.54M) | Time:00:18.39 | Mem:191.28M, Peak:191.28M | Scene, ViewLayer | Sample 6/6
+Fra:1 Mem:305.07M (Peak 410.54M) | Time:00:18.39 | Mem:191.28M, Peak:191.28M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\taehun\Documents\ChatGPT\rail-simulator\Rail-Simulator-Assets\renders\Quarter.png'
+Time: 00:18.71 (Saving: 00:00.29)
+
+Fra:1 Mem:69.20M (Peak 69.20M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Spine
+Fra:1 Mem:69.20M (Peak 69.20M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Kick
+Fra:1 Mem:69.20M (Peak 69.20M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower.Access.Slot
+Fra:1 Mem:69.21M (Peak 69.21M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Case
+Fra:1 Mem:69.21M (Peak 69.21M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower2.Access.Door
+Fra:1 Mem:69.23M (Peak 69.23M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Case
+Fra:1 Mem:69.23M (Peak 69.23M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Tower3.Access.Door
+Fra:1 Mem:69.23M (Peak 69.23M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Sheet
+Fra:1 Mem:69.24M (Peak 69.24M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Lock
+Fra:1 Mem:69.25M (Peak 69.25M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Door.Hinge
+Fra:1 Mem:69.25M (Peak 69.25M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Footplate
+Fra:1 Mem:69.25M (Peak 69.25M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Frame.Footplate2
+Fra:1 Mem:69.27M (Peak 69.27M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Pad
+Fra:1 Mem:69.37M (Peak 69.37M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pedal.Hinge.Ridge
+Fra:1 Mem:69.41M (Peak 69.41M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Apron
+Fra:1 Mem:69.41M (Peak 69.41M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Worktop
+Fra:1 Mem:69.42M (Peak 69.42M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Housing
+Fra:1 Mem:69.44M (Peak 69.44M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Brow
+Fra:1 Mem:69.46M (Peak 69.46M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Rail
+Fra:1 Mem:69.47M (Peak 69.47M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Serial
+Fra:1 Mem:69.47M (Peak 69.47M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Number
+Fra:1 Mem:69.47M (Peak 69.47M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Console.Rake.Divider
+Fra:1 Mem:69.48M (Peak 69.48M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Seal
+Fra:1 Mem:69.49M (Peak 69.49M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Lip
+Fra:1 Mem:69.50M (Peak 69.50M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Recess
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Scale
+Fra:1 Mem:69.54M (Peak 69.54M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Hub
+Fra:1 Mem:69.55M (Peak 69.55M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Needle.Blade
+Fra:1 Mem:69.55M (Peak 69.55M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Lens
+Fra:1 Mem:69.56M (Peak 69.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.A.Tag
+Fra:1 Mem:69.56M (Peak 69.56M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Scale
+Fra:1 Mem:69.57M (Peak 69.57M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.V.Tag
+Fra:1 Mem:69.57M (Peak 69.57M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Scale
+Fra:1 Mem:69.58M (Peak 69.58M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Aux.Tag
+Fra:1 Mem:69.58M (Peak 69.58M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Seal
+Fra:1 Mem:69.58M (Peak 69.58M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Lip
+Fra:1 Mem:69.62M (Peak 69.62M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.Speed.Recess
+Fra:1 Mem:69.62M (Peak 69.62M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Seal
+Fra:1 Mem:69.63M (Peak 69.63M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Recess
+Fra:1 Mem:69.66M (Peak 69.66M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Gauges.MR.Needle.Blade
+Fra:1 Mem:69.68M (Peak 69.68M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Body
+Fra:1 Mem:69.69M (Peak 69.69M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Rim
+Fra:1 Mem:69.72M (Peak 69.72M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ADU.Key
+Fra:1 Mem:69.73M (Peak 69.73M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Enclosure
+Fra:1 Mem:69.74M (Peak 69.74M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Monitor.Screen
+Fra:1 Mem:69.74M (Peak 69.74M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank.Plate
+Fra:1 Mem:69.75M (Peak 69.75M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Bank2.Plate
+Fra:1 Mem:69.76M (Peak 69.76M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Case
+Fra:1 Mem:69.77M (Peak 69.77M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Emitter
+Fra:1 Mem:69.77M (Peak 69.77M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp.Legend
+Fra:1 Mem:69.77M (Peak 69.77M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp2.Legend
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp3.Legend
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp4.Legend
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Emitter
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp6.Legend
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp7.Legend
+Fra:1 Mem:69.78M (Peak 69.78M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp8.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp9.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp10.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp11.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp12.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp13.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Lamp14.Legend
+Fra:1 Mem:69.79M (Peak 69.79M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Plate
+Fra:1 Mem:69.80M (Peak 69.80M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Name
+Fra:1 Mem:69.80M (Peak 69.80M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Normal
+Fra:1 Mem:69.80M (Peak 69.80M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Ring
+Fra:1 Mem:69.80M (Peak 69.80M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Bar
+Fra:1 Mem:69.82M (Peak 69.82M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EBCOS.Pivot.Index
+Fra:1 Mem:69.83M (Peak 69.83M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Seal
+Fra:1 Mem:69.83M (Peak 69.83M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Nut
+Fra:1 Mem:69.84M (Peak 69.84M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Post
+Fra:1 Mem:69.85M (Peak 69.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap
+Fra:1 Mem:69.85M (Peak 69.85M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.Button.Cap.Arc
+Fra:1 Mem:69.91M (Peak 69.91M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lamps.EPanDS
+Fra:1 Mem:69.91M (Peak 69.91M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Pull
+Fra:1 Mem:69.92M (Peak 69.92M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BreakerPanel.Face.Panel
+Fra:1 Mem:69.93M (Peak 69.93M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Panel
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Seal
+Fra:1 Mem:69.94M (Peak 69.94M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Inset
+Fra:1 Mem:69.95M (Peak 69.95M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button.Cap
+Fra:1 Mem:69.96M (Peak 69.96M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Inset
+Fra:1 Mem:69.96M (Peak 69.96M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Cap
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button2.Label
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Bezel
+Fra:1 Mem:70.00M (Peak 70.00M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button3.Label
+Fra:1 Mem:70.02M (Peak 70.02M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Bezel
+Fra:1 Mem:70.02M (Peak 70.02M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button4.Label
+Fra:1 Mem:70.06M (Peak 70.06M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Bezel
+Fra:1 Mem:70.07M (Peak 70.07M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button5.Label
+Fra:1 Mem:70.08M (Peak 70.08M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Bezel
+Fra:1 Mem:70.09M (Peak 70.09M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button6.Label
+Fra:1 Mem:70.09M (Peak 70.09M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button7.Label
+Fra:1 Mem:70.10M (Peak 70.10M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Bezel
+Fra:1 Mem:70.13M (Peak 70.13M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buttons.Button8.Cap
+Fra:1 Mem:70.13M (Peak 70.13M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Grille
+Fra:1 Mem:70.14M (Peak 70.14M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent3
+Fra:1 Mem:70.15M (Peak 70.15M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Buzzer.Vent5
+Fra:1 Mem:70.16M (Peak 70.16M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Plate
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Display
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Slit
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num
+Fra:1 Mem:70.19M (Peak 70.19M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num2
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band2
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band3
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band4
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band5
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num6
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band6
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Num7
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Band7
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key8
+Fra:1 Mem:70.22M (Peak 70.22M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text2
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text4
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Key12
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | AuxConsole.Text5
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.Well
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Base
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Legend
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Rocker
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Breakers.NFB.Axis.Mark
+Fra:1 Mem:70.26M (Peak 70.26M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Deck
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing
+Fra:1 Mem:70.27M (Peak 70.27M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Housing3
+Fra:1 Mem:70.28M (Peak 70.28M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Drum
+Fra:1 Mem:70.35M (Peak 70.35M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Head
+Fra:1 Mem:70.35M (Peak 70.35M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Hub.Pivot.Arm
+Fra:1 Mem:70.35M (Peak 70.35M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch
+Fra:1 Mem:70.36M (Peak 70.36M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PowerHandle.Notch3
+Fra:1 Mem:70.36M (Peak 70.36M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Deck
+Fra:1 Mem:70.39M (Peak 70.39M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Housing3
+Fra:1 Mem:70.39M (Peak 70.39M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Drum
+Fra:1 Mem:70.41M (Peak 70.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | BrakeHandle.Hub.Pivot.Arm
+Fra:1 Mem:70.41M (Peak 70.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Main.Plate
+Fra:1 Mem:70.42M (Peak 70.42M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Seal
+Fra:1 Mem:70.44M (Peak 70.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Nut
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Cap
+Fra:1 Mem:70.45M (Peak 70.45M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button.Label
+Fra:1 Mem:70.48M (Peak 70.48M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button2.Label
+Fra:1 Mem:70.50M (Peak 70.50M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Bezel
+Fra:1 Mem:70.51M (Peak 70.51M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button3.Label
+Fra:1 Mem:70.52M (Peak 70.52M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button4.Label
+Fra:1 Mem:70.53M (Peak 70.53M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Plate
+Fra:1 Mem:70.54M (Peak 70.54M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Post
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark
+Fra:1 Mem:70.58M (Peak 70.58M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Post2
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark2
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Receiver.Mark3
+Fra:1 Mem:70.59M (Peak 70.59M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Plate
+Fra:1 Mem:70.61M (Peak 70.61M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Rim
+Fra:1 Mem:70.62M (Peak 70.62M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Light
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Mark
+Fra:1 Mem:70.63M (Peak 70.63M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Lever
+Fra:1 Mem:70.65M (Peak 70.65M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary.Pivot.Boss
+Fra:1 Mem:70.66M (Peak 70.66M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Plate
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Mark2
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Pivot.Lever
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Rotary2.Name
+Fra:1 Mem:70.67M (Peak 70.67M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Plate
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Tag
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Socket
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Buzzer.Label
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Seal
+Fra:1 Mem:70.69M (Peak 70.69M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Nut
+Fra:1 Mem:70.69M (Peak 70.69M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Bezel
+Fra:1 Mem:70.69M (Peak 70.69M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Switches.Button5.Cap
+Fra:1 Mem:70.71M (Peak 70.71M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Mount
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Label
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Label2
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | SideSelector.Boss
+Fra:1 Mem:70.75M (Peak 70.75M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Plate
+Fra:1 Mem:70.77M (Peak 70.77M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Socket
+Fra:1 Mem:70.77M (Peak 70.77M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key.Cap
+Fra:1 Mem:70.80M (Peak 70.80M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Key5.Cap
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Badge
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Radio.Handset.Neck
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:70.81M (Peak 70.81M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_102.png
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_32.png
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialV.png
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Print_34.png
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading DialMR.png
+Fra:1 Mem:67.94M (Peak 71.02M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading Vehicle.png
+Fra:1 Mem:74.92M (Peak 74.98M) | Time:00:00.13 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Images | Loading Print_35.png
+Fra:1 Mem:77.07M (Peak 77.07M) | Time:00:00.14 | Mem:0.22M, Peak:0.22M | Scene, ViewLayer | Updating Images | Loading Print_101.png
+Fra:1 Mem:77.28M (Peak 77.28M) | Time:00:00.14 | Mem:0.43M, Peak:0.43M | Scene, ViewLayer | Updating Images | Loading Print_36.png
+Fra:1 Mem:77.24M (Peak 77.28M) | Time:00:00.14 | Mem:0.64M, Peak:0.64M | Scene, ViewLayer | Updating Images | Loading Print_37.png
+Fra:1 Mem:77.74M (Peak 77.74M) | Time:00:00.14 | Mem:0.78M, Peak:0.78M | Scene, ViewLayer | Updating Images | Loading Print_38.png
+Fra:1 Mem:77.52M (Peak 77.74M) | Time:00:00.14 | Mem:0.99M, Peak:0.99M | Scene, ViewLayer | Updating Images | Loading Print_39.png
+Fra:1 Mem:77.66M (Peak 77.74M) | Time:00:00.14 | Mem:1.15M, Peak:1.15M | Scene, ViewLayer | Updating Images | Loading Print_100.png
+Fra:1 Mem:78.16M (Peak 78.16M) | Time:00:00.14 | Mem:1.30M, Peak:1.30M | Scene, ViewLayer | Updating Images | Loading Print_40.png
+Fra:1 Mem:78.00M (Peak 78.16M) | Time:00:00.14 | Mem:1.44M, Peak:1.44M | Scene, ViewLayer | Updating Images | Loading Print_41.png
+Fra:1 Mem:78.15M (Peak 78.16M) | Time:00:00.14 | Mem:1.58M, Peak:1.58M | Scene, ViewLayer | Updating Images | Loading Print_42.png
+Fra:1 Mem:78.00M (Peak 78.16M) | Time:00:00.14 | Mem:1.72M, Peak:1.72M | Scene, ViewLayer | Updating Images | Loading Print_43.png
+Fra:1 Mem:78.00M (Peak 78.16M) | Time:00:00.14 | Mem:1.92M, Peak:1.92M | Scene, ViewLayer | Updating Images | Loading Print_99.png
+Fra:1 Mem:80.02M (Peak 81.03M) | Time:00:00.15 | Mem:2.92M, Peak:2.92M | Scene, ViewLayer | Updating Images | Loading Print_44.png
+Fra:1 Mem:82.73M (Peak 82.73M) | Time:00:00.15 | Mem:3.07M, Peak:3.07M | Scene, ViewLayer | Updating Images | Loading Print_45.png
+Fra:1 Mem:83.16M (Peak 83.74M) | Time:00:00.15 | Mem:4.07M, Peak:4.07M | Scene, ViewLayer | Updating Images | Loading Print_46.png
+Fra:1 Mem:81.45M (Peak 83.74M) | Time:00:00.15 | Mem:5.07M, Peak:5.07M | Scene, ViewLayer | Updating Images | Loading Print_47.png
+Fra:1 Mem:80.03M (Peak 83.74M) | Time:00:00.15 | Mem:5.21M, Peak:5.21M | Scene, ViewLayer | Updating Images | Loading Print_48.png
+Fra:1 Mem:80.32M (Peak 83.74M) | Time:00:00.15 | Mem:6.21M, Peak:6.21M | Scene, ViewLayer | Updating Images | Loading Print_49.png
+Fra:1 Mem:80.30M (Peak 83.74M) | Time:00:00.15 | Mem:6.35M, Peak:6.35M | Scene, ViewLayer | Updating Images | Loading Print_50.png
+Fra:1 Mem:80.30M (Peak 83.74M) | Time:00:00.15 | Mem:7.62M, Peak:7.62M | Scene, ViewLayer | Updating Images | Loading Print_51.png
+Fra:1 Mem:80.00M (Peak 83.74M) | Time:00:00.15 | Mem:7.90M, Peak:7.90M | Scene, ViewLayer | Updating Images | Loading Print_52.png
+Fra:1 Mem:79.15M (Peak 83.74M) | Time:00:00.15 | Mem:7.90M, Peak:7.90M | Scene, ViewLayer | Updating Images | Loading Print_53.png
+Fra:1 Mem:79.13M (Peak 83.74M) | Time:00:00.15 | Mem:8.90M, Peak:8.90M | Scene, ViewLayer | Updating Images | Loading Print_54.png
+Fra:1 Mem:79.13M (Peak 83.74M) | Time:00:00.15 | Mem:9.04M, Peak:9.04M | Scene, ViewLayer | Updating Images | Loading Print_55.png
+Fra:1 Mem:80.99M (Peak 83.74M) | Time:00:00.16 | Mem:9.18M, Peak:9.18M | Scene, ViewLayer | Updating Images | Loading Print_56.png
+Fra:1 Mem:80.99M (Peak 83.74M) | Time:00:00.16 | Mem:9.33M, Peak:9.33M | Scene, ViewLayer | Updating Images | Loading Print_57.png
+Fra:1 Mem:80.53M (Peak 83.74M) | Time:00:00.16 | Mem:11.18M, Peak:11.18M | Scene, ViewLayer | Updating Images | Loading Print_58.png
+Fra:1 Mem:80.65M (Peak 83.74M) | Time:00:00.16 | Mem:11.24M, Peak:11.24M | Scene, ViewLayer | Updating Images | Loading Print_59.png
+Fra:1 Mem:81.00M (Peak 83.74M) | Time:00:00.16 | Mem:11.38M, Peak:11.38M | Scene, ViewLayer | Updating Images | Loading Print_60.png
+Fra:1 Mem:80.99M (Peak 83.74M) | Time:00:00.16 | Mem:11.45M, Peak:11.45M | Scene, ViewLayer | Updating Images | Loading Print_61.png
+Fra:1 Mem:81.90M (Peak 83.74M) | Time:00:00.16 | Mem:11.60M, Peak:11.60M | Scene, ViewLayer | Updating Images | Loading Print_98.png
+Fra:1 Mem:81.72M (Peak 83.74M) | Time:00:00.16 | Mem:11.77M, Peak:11.77M | Scene, ViewLayer | Updating Images | Loading Print_62.png
+Fra:1 Mem:81.80M (Peak 83.74M) | Time:00:00.16 | Mem:11.95M, Peak:11.95M | Scene, ViewLayer | Updating Images | Loading Print_63.png
+Fra:1 Mem:81.64M (Peak 83.74M) | Time:00:00.16 | Mem:12.16M, Peak:12.16M | Scene, ViewLayer | Updating Images | Loading Print_64.png
+Fra:1 Mem:81.83M (Peak 83.74M) | Time:00:00.16 | Mem:12.34M, Peak:12.34M | Scene, ViewLayer | Updating Images | Loading Print_65.png
+Fra:1 Mem:81.79M (Peak 83.74M) | Time:00:00.16 | Mem:12.52M, Peak:12.52M | Scene, ViewLayer | Updating Images | Loading Print_66.png
+Fra:1 Mem:81.98M (Peak 83.74M) | Time:00:00.16 | Mem:12.69M, Peak:12.69M | Scene, ViewLayer | Updating Images | Loading Print_67.png
+Fra:1 Mem:81.91M (Peak 83.74M) | Time:00:00.16 | Mem:12.87M, Peak:12.87M | Scene, ViewLayer | Updating Images | Loading Print_68.png
+Fra:1 Mem:81.79M (Peak 83.74M) | Time:00:00.16 | Mem:12.92M, Peak:12.92M | Scene, ViewLayer | Updating Images | Loading Print_69.png
+Fra:1 Mem:82.05M (Peak 83.74M) | Time:00:00.16 | Mem:12.98M, Peak:12.98M | Scene, ViewLayer | Updating Images | Loading Print_70.png
+Fra:1 Mem:82.21M (Peak 83.74M) | Time:00:00.16 | Mem:13.15M, Peak:13.15M | Scene, ViewLayer | Updating Images | Loading Print_71.png
+Fra:1 Mem:81.91M (Peak 83.74M) | Time:00:00.16 | Mem:13.49M, Peak:13.49M | Scene, ViewLayer | Updating Images | Loading Print_72.png
+Fra:1 Mem:81.97M (Peak 83.74M) | Time:00:00.16 | Mem:13.55M, Peak:13.55M | Scene, ViewLayer | Updating Images | Loading Print_73.png
+Fra:1 Mem:82.03M (Peak 83.74M) | Time:00:00.17 | Mem:13.60M, Peak:13.60M | Scene, ViewLayer | Updating Images | Loading Print_74.png
+Fra:1 Mem:81.97M (Peak 83.74M) | Time:00:00.17 | Mem:13.65M, Peak:13.65M | Scene, ViewLayer | Updating Images | Loading Print_75.png
+Fra:1 Mem:82.34M (Peak 83.74M) | Time:00:00.17 | Mem:13.71M, Peak:13.71M | Scene, ViewLayer | Updating Images | Loading Print_76.png
+Fra:1 Mem:82.34M (Peak 83.74M) | Time:00:00.17 | Mem:13.76M, Peak:13.76M | Scene, ViewLayer | Updating Images | Loading Print_77.png
+Fra:1 Mem:82.12M (Peak 83.74M) | Time:00:00.17 | Mem:14.01M, Peak:14.01M | Scene, ViewLayer | Updating Images | Loading Print_97.png
+Fra:1 Mem:82.28M (Peak 83.74M) | Time:00:00.17 | Mem:14.06M, Peak:14.06M | Scene, ViewLayer | Updating Images | Loading Print_78.png
+Fra:1 Mem:82.35M (Peak 83.74M) | Time:00:00.17 | Mem:14.11M, Peak:14.11M | Scene, ViewLayer | Updating Images | Loading Print_79.png
+Fra:1 Mem:82.35M (Peak 83.74M) | Time:00:00.17 | Mem:14.17M, Peak:14.17M | Scene, ViewLayer | Updating Images | Loading Print_80.png
+Fra:1 Mem:82.53M (Peak 83.74M) | Time:00:00.17 | Mem:14.22M, Peak:14.22M | Scene, ViewLayer | Updating Images | Loading Print_81.png
+Fra:1 Mem:82.48M (Peak 83.74M) | Time:00:00.17 | Mem:14.27M, Peak:14.27M | Scene, ViewLayer | Updating Images | Loading Print_82.png
+Fra:1 Mem:82.59M (Peak 83.74M) | Time:00:00.17 | Mem:14.33M, Peak:14.33M | Scene, ViewLayer | Updating Images | Loading Print_83.png
+Fra:1 Mem:82.82M (Peak 83.74M) | Time:00:00.17 | Mem:14.39M, Peak:14.39M | Scene, ViewLayer | Updating Images | Loading Print_84.png
+Fra:1 Mem:82.82M (Peak 83.74M) | Time:00:00.17 | Mem:14.46M, Peak:14.46M | Scene, ViewLayer | Updating Images | Loading Print_85.png
+Fra:1 Mem:82.76M (Peak 83.74M) | Time:00:00.17 | Mem:14.52M, Peak:14.52M | Scene, ViewLayer | Updating Images | Loading Print_86.png
+Fra:1 Mem:82.82M (Peak 83.74M) | Time:00:00.17 | Mem:14.57M, Peak:14.57M | Scene, ViewLayer | Updating Images | Loading Print_87.png
+Fra:1 Mem:82.98M (Peak 83.74M) | Time:00:00.17 | Mem:14.64M, Peak:14.64M | Scene, ViewLayer | Updating Images | Loading Print_88.png
+Fra:1 Mem:82.88M (Peak 83.74M) | Time:00:00.17 | Mem:14.79M, Peak:14.79M | Scene, ViewLayer | Updating Images | Loading Print_96.png
+Fra:1 Mem:82.91M (Peak 83.74M) | Time:00:00.17 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Images | Loading Print_89.png
+Fra:1 Mem:82.95M (Peak 83.74M) | Time:00:00.17 | Mem:14.89M, Peak:14.89M | Scene, ViewLayer | Updating Images | Loading Print_90.png
+Fra:1 Mem:82.98M (Peak 83.74M) | Time:00:00.17 | Mem:14.96M, Peak:14.96M | Scene, ViewLayer | Updating Images | Loading Print_91.png
+Fra:1 Mem:83.06M (Peak 83.74M) | Time:00:00.17 | Mem:14.99M, Peak:14.99M | Scene, ViewLayer | Updating Images | Loading Print_92.png
+Fra:1 Mem:83.06M (Peak 83.74M) | Time:00:00.17 | Mem:15.03M, Peak:15.03M | Scene, ViewLayer | Updating Images | Loading Print_93.png
+Fra:1 Mem:83.01M (Peak 83.74M) | Time:00:00.17 | Mem:15.06M, Peak:15.06M | Scene, ViewLayer | Updating Images | Loading Print_94.png
+Fra:1 Mem:83.40M (Peak 83.74M) | Time:00:00.17 | Mem:15.10M, Peak:15.10M | Scene, ViewLayer | Updating Images | Loading Print_95.png
+Fra:1 Mem:63.29M (Peak 83.74M) | Time:00:00.19 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:63.29M (Peak 83.74M) | Time:00:00.19 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:63.29M (Peak 83.74M) | Time:00:00.19 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:63.29M (Peak 83.74M) | Time:00:00.19 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:63.44M (Peak 83.74M) | Time:00:00.19 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:63.61M (Peak 83.74M) | Time:00:00.19 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:63.61M (Peak 83.74M) | Time:00:00.19 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:63.61M (Peak 83.74M) | Time:00:00.19 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:63.61M (Peak 83.74M) | Time:00:00.19 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:63.61M (Peak 83.74M) | Time:00:00.19 | Mem:17.10M, Peak:17.10M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:63.93M (Peak 83.74M) | Time:00:00.19 | Mem:17.11M, Peak:17.11M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Bolt_Al 2/52 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Neck_ABS 59/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Ridge_ABS 7/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.36M, Peak:17.36M | Scene, ViewLayer | Updating Geometry BVH Rail_ABS 8/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Recess_Edge 11/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Blade_Edge 12/58 | Building BVH 0%
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Blade_Edge 12/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Geometry BVH Hub_Al 13/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.44M, Peak:17.44M | Scene, ViewLayer | Updating Geometry BVH Lens_Glass 14/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.46M, Peak:17.46M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory 15/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.46M, Peak:17.46M | Scene, ViewLayer | Updating Geometry BVH Guard_ABS 16/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.47M, Peak:17.47M | Scene, ViewLayer | Updating Geometry BVH Cup_ABS 58/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.48M, Peak:17.48M | Scene, ViewLayer | Updating Geometry BVH Case_ABS 17/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.49M, Peak:17.49M | Scene, ViewLayer | Updating Geometry BVH Rim_Steel 18/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.52M, Peak:17.52M | Scene, ViewLayer | Updating Geometry BVH Cradle_Rubber 57/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.55M, Peak:17.55M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensSmoke 19/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.55M, Peak:17.57M | Scene, ViewLayer | Updating Geometry BVH Emitter_LensRed 20/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.60M, Peak:17.60M | Scene, ViewLayer | Updating Geometry BVH Arc_Ivory 21/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.004 22/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Geometry BVH Cap_CapBlue 25/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.005 26/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.66M, Peak:17.66M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.002 28/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.68M, Peak:17.68M | Scene, ViewLayer | Updating Geometry BVH Post_ABS.001 29/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.69M, Peak:17.69M | Scene, ViewLayer | Updating Geometry BVH Cap_Mushroom.001 30/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.74M, Peak:17.74M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.001 32/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.76M, Peak:17.76M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.002 33/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.76M, Peak:17.76M | Scene, ViewLayer | Updating Geometry BVH Cap_Amber 56/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.77M, Peak:17.77M | Scene, ViewLayer | Updating Geometry BVH Vent_Rubber.003 34/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.85M, Peak:17.85M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.001 36/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.86M, Peak:17.86M | Scene, ViewLayer | Updating Geometry BVH Slit_Rubber 35/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.90M, Peak:17.90M | Scene, ViewLayer | Updating Geometry BVH Key_Ivory.002 37/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.89M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Legend_Al 39/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.89M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Housing_Edge 42/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.89M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Housing_Al 43/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.90M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Cap_Milk 55/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Seal_Rubber.006 45/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Socket_ABS.001 54/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.003 46/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Geometry BVH Inset_Edge.003 47/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:17.93M, Peak:17.93M | Scene, ViewLayer | Updating Geometry BVH Cap_CapGreen.001 48/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:18.02M, Peak:18.02M | Scene, ViewLayer | Updating Geometry BVH Nut_Al.004 49/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:18.03M, Peak:18.04M | Scene, ViewLayer | Updating Geometry BVH Seat_Chrome 52/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.19 | Mem:18.04M, Peak:18.04M | Scene, ViewLayer | Updating Geometry BVH Boss_Al 53/58 | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.20 | Mem:18.23M, Peak:18.25M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.20 | Mem:18.23M, Peak:18.25M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.20 | Mem:20.53M, Peak:21.46M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:63.88M (Peak 83.74M) | Time:00:00.20 | Mem:20.53M, Peak:21.46M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:20.53M, Peak:21.46M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.63M, Peak:21.63M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.64M, Peak:21.64M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.64M, Peak:21.64M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.64M, Peak:21.64M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.64M, Peak:21.64M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.72M, Peak:21.72M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:64.99M (Peak 83.74M) | Time:00:00.20 | Mem:21.72M, Peak:21.72M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:65.01M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:65.01M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:65.01M (Peak 83.74M) | Time:00:00.20 | Mem:21.67M, Peak:21.75M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:65.01M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:65.01M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:65.03M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:65.03M (Peak 83.74M) | Time:00:00.20 | Mem:21.75M, Peak:21.75M | Scene, ViewLayer | Sample 0/6
+Fra:1 Mem:232.15M (Peak 232.15M) | Time:00:01.83 | Remaining:00:08.13 | Mem:188.75M, Peak:188.75M | Scene, ViewLayer | Sample 1/6
+Fra:1 Mem:302.47M (Peak 407.94M) | Time:00:25.10 | Mem:188.75M, Peak:188.75M | Scene, ViewLayer | Sample 6/6
+Fra:1 Mem:302.47M (Peak 407.94M) | Time:00:25.10 | Mem:188.75M, Peak:188.75M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\taehun\Documents\ChatGPT\rail-simulator\Rail-Simulator-Assets\renders\Detail.png'
+Time: 00:25.46 (Saving: 00:00.34)
+
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation\\Blender\\4.5').

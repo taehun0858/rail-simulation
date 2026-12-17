@@ -1,0 +1,51 @@
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation\\Blender\\4.5').
+22:44:52 | INFO: Data are loaded, start creating Blender stuff
+22:44:52 | INFO: Blender create Mesh node Bolt_Al
+22:44:52 | INFO: Blender create Mesh node Deck_Steel
+22:44:52 | INFO: Blender create Mesh node Housing_Edge
+22:44:52 | INFO: Blender create Mesh node Housing_Al
+22:44:52 | INFO: Blender create Mesh node Housing_Al.001
+22:44:52 | INFO: Blender create Mesh node Housing_Chrome
+22:44:52 | INFO: Blender create Mesh node Arm_Chrome.001
+22:44:52 | INFO: Blender create Mesh node Ball_ABS
+22:44:52 | INFO: Blender create Mesh node Drum_Chrome
+22:44:52 | INFO: Blender create Mesh node Slot_Edge
+22:44:52 | INFO: glTF import finished in 0.03s
+INFO Draco mesh compression is available, use library at C:\Users\taehun\Documents\ChatGPT\rail-simulator\.blender-env\Lib\site-packages\bpy\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+22:44:52 | INFO: Starting glTF 2.0 export
+22:44:52 | INFO: Extracting primitive: Bolt_Al
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Deck_Steel
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Housing_Edge
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Housing_Al
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Housing_Al.001
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Housing_Chrome
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Arm_Chrome.001
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Ball_ABS
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Drum_Chrome
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Extracting primitive: Slot_Edge
+22:44:52 | INFO: Primitives created: 1
+22:44:52 | INFO: Finished glTF 2.0 export in 0.11705636978149414 s
+
+Extensions: writing cache failed ([WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\taehun\\AppData\\Roaming\\Blender Foundation\\Blender\\4.5').
+22:44:53 | INFO: Data are loaded, start creating Blender stuff
+22:44:53 | INFO: Blender create Mesh node Bolt_Al
+22:44:53 | INFO: Blender create Mesh node Deck_Steel
+22:44:53 | INFO: Blender create Mesh node Housing_Edge
+22:44:53 | INFO: Blender create Mesh node Housing_Al
+22:44:53 | INFO: Blender create Mesh node Housing_Al.001
+22:44:53 | INFO: Blender create Mesh node Housing_Chrome
+22:44:53 | INFO: Blender create Mesh node Arm_Chrome.001
+22:44:53 | INFO: Blender create Mesh node Ball_ABS
+22:44:53 | INFO: Blender create Mesh node Drum_Chrome
+22:44:53 | INFO: Blender create Mesh node Slot_Edge
+22:44:53 | INFO: glTF import finished in 0.03s
+GLB verified 2.2152206611281144e-06 270.00000886318236 2.2152206611281144e-06 217

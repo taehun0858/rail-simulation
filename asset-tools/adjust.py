@@ -1,0 +1,26 @@
+from pathlib import Path
+a=Path('asset-tools')
+p=a/'cab.js';s=p.read_text('utf8').replace('ids[\'Monitor.Screen\'].material=display.mat','display.tx.flipY=false;ids["Monitor.Screen"].material=display.mat')
+s=s.replace('function needle(id,t){aim','function needle(id,t){ids[id+".Needle"].rotation.reorder("YXZ");aim')
+s=s.replace('const targets=new Map()',"""const targets=new Map()
+ids['Lamps.Light'].material=new T.MeshBasicMaterial({color:'#252831'})
+for(const n of ['Gauges.A','Gauges.V','BC.BC','Gauges.MR','Gauges.Speed']){
+ const o=ids[n+'.Scale'];o.material=new T.MeshBasicMaterial({map:o.material.map})
+}
+""").replace("ids['Lamps.Light'].material=new T.MeshBasicMaterial({color:v.alert?red:'#252831'})","ids['Lamps.Light'].material.color.set(v.alert?red:'#252831')")
+s=s.replace('v.power?.59:.015','v.power?.59:.015').replace('const bg=','const bg=')
+s=s.replace('v.pan?-.53:.53','v.pan?.53:-.53')
+s=s.replace('window.renderCab=sync','window.renderCab=sync;window.focusCab=focus')
+p.write_text(s,'utf8')
+p=a/'game.html';s=p.read_text('utf8').replace('<button id="compare"', '<div><button id="demo">▶ 시범 재생</button><button id="compare"').replace('정상과 비교</button></div>','정상과 비교</button></div></div>').replace('연습은 노란색 버튼부터 누르세요. 첫 조작부터 시간이 기록됩니다.','기기를 직접 누르거나 시범 재생으로 변화를 확인하세요.').replace('<title>선로 04','<title>3D 운전대')
+p.write_text(s,'utf8')
+p=a/'game.js';s=p.read_text('utf8').replace('function start(i){','function start(i){\n if(window.stopDemo)window.stopDemo()').replace('function act(k){','function act(k,auto=false){\n if((window.isDemo&&!auto)||comparing)return')
+s=s.replace('records[recordKey(idx)]=Math.max(score,old??0)','if(!window.isDemo)records[recordKey(idx)]=Math.max(score,old??0)').replace("$('next').textContent=idx", """if(window.isDemo){$('result').textContent='시범 종료';$('summary').textContent='다시 시작을 눌러 직접 조작하세요.';window.stopDemo()}
+ $('next').textContent=idx""")
+s=s.replace('let comparing=false','let comparing=false')
+s=s.replace("state.stopped=false","state.stopped=false").replace("if(k==='grip')state.monitor='DSD 경고 지속'","if(k==='grip'){state.monitor='DSD 경고 지속';state.bc='상승'}")
+s=s.replace("const pressure=sc?.93:", "const pressure=sc?.93:").replace('st.bc===\'완해\'?0:st.brake*.105','st.bc===\'완해\'?st.brake*.105:st.brake*.105').replace("st.bc==='0'||st.bc==='완해'?st.brake*.105:st.brake*.105","st.bc==='0'?0:st.brake*.105")
+s=s.replace("const g='#56ff9b'", "const g='#56ff9b'")
+s=s.replace("if(black){lights.fill(false);active.length=0}","if(black){lights.fill(false);active.length=0}")
+s=s.replace("if(drag!==null){let k", "if(drag!==null){let k")
+p.write_text(s,'utf8')

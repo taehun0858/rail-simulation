@@ -1,0 +1,439 @@
+{
+  "Gauges.A.Tag": {
+    "text": [
+      "전류계"
+    ],
+    "texture": "Print_32.png"
+  },
+  "Gauges.V.Tag": {
+    "text": [
+      "축전지 전압계"
+    ],
+    "texture": "Print_33.png"
+  },
+  "Gauges.Aux.Tag": {
+    "text": [
+      "가선 전압계"
+    ],
+    "texture": "Print_34.png"
+  },
+  "Lamps.Lamp.Legend": {
+    "text": [
+      "SPARE"
+    ],
+    "texture": "Print_35.png"
+  },
+  "Lamps.Lamp2.Legend": {
+    "text": [
+      "ACV"
+    ],
+    "texture": "Print_36.png"
+  },
+  "Lamps.Lamp3.Legend": {
+    "text": [
+      "DCV"
+    ],
+    "texture": "Print_37.png"
+  },
+  "Lamps.Lamp4.Legend": {
+    "text": [
+      "POWER",
+      "CRT"
+    ],
+    "texture": "Print_38.png"
+  },
+  "Lamps.Lamp5.Legend": {
+    "text": [
+      "MCB",
+      "ON"
+    ],
+    "texture": "Print_39.png"
+  },
+  "Lamps.Lamp6.Legend": {
+    "text": [
+      "MCB",
+      "OFF"
+    ],
+    "texture": "Print_40.png"
+  },
+  "Lamps.Lamp7.Legend": {
+    "text": [
+      "FAULT"
+    ],
+    "texture": "Print_41.png"
+  },
+  "Lamps.Lamp8.Legend": {
+    "text": [
+      "HSCB"
+    ],
+    "texture": "Print_42.png"
+  },
+  "Lamps.Lamp9.Legend": {
+    "text": [
+      "UCO"
+    ],
+    "texture": "Print_43.png"
+  },
+  "Lamps.Lamp10.Legend": {
+    "text": [
+      "DOOR"
+    ],
+    "texture": "Print_44.png"
+  },
+  "Lamps.Lamp11.Legend": {
+    "text": [
+      "VCO"
+    ],
+    "texture": "Print_45.png"
+  },
+  "Lamps.Lamp12.Legend": {
+    "text": [
+      "SIV"
+    ],
+    "texture": "Print_46.png"
+  },
+  "Lamps.Lamp13.Legend": {
+    "text": [
+      "SqLp"
+    ],
+    "texture": "Print_47.png"
+  },
+  "Lamps.Lamp14.Legend": {
+    "text": [
+      "CRLp"
+    ],
+    "texture": "Print_48.png"
+  },
+  "Lamps.EBCOS.Name": {
+    "text": [
+      "EBCOS",
+      "비상제동개방"
+    ],
+    "texture": "Print_49.png"
+  },
+  "Lamps.EBCOS.Normal": {
+    "text": [
+      "정상"
+    ],
+    "texture": "Print_50.png"
+  },
+  "Lamps.EBCOS.Open": {
+    "text": [
+      "개방"
+    ],
+    "texture": "Print_51.png"
+  },
+  "Lamps.EPanDS": {
+    "text": [
+      "EPanDS"
+    ],
+    "texture": "Print_52.png"
+  },
+  "Buttons.Button2.Label": {
+    "text": [
+      "TEST"
+    ],
+    "texture": "Print_53.png"
+  },
+  "Buttons.Button3.Label": {
+    "text": [
+      "VRS"
+    ],
+    "texture": "Print_54.png"
+  },
+  "Buttons.Button4.Label": {
+    "text": [
+      "ESPS"
+    ],
+    "texture": "Print_55.png"
+  },
+  "Buttons.Button5.Label": {
+    "text": [
+      "VCOS"
+    ],
+    "texture": "Print_56.png"
+  },
+  "Buttons.Button6.Label": {
+    "text": [
+      "RS"
+    ],
+    "texture": "Print_57.png"
+  },
+  "Buttons.Button7.Label": {
+    "text": [
+      "CPRS"
+    ],
+    "texture": "Print_58.png"
+  },
+  "Buttons.Button8.Label": {
+    "text": [
+      "ACMCS"
+    ],
+    "texture": "Print_59.png"
+  },
+  "AuxConsole.Num": {
+    "text": [
+      "1"
+    ],
+    "texture": "Print_60.png"
+  },
+  "AuxConsole.Band": {
+    "text": [
+      "방송1"
+    ],
+    "texture": "Print_61.png"
+  },
+  "AuxConsole.Num2": {
+    "text": [
+      "2"
+    ],
+    "texture": "Print_62.png"
+  },
+  "AuxConsole.Band2": {
+    "text": [
+      "방송2"
+    ],
+    "texture": "Print_63.png"
+  },
+  "AuxConsole.Num3": {
+    "text": [
+      "3"
+    ],
+    "texture": "Print_64.png"
+  },
+  "AuxConsole.Band3": {
+    "text": [
+      "방송3"
+    ],
+    "texture": "Print_65.png"
+  },
+  "AuxConsole.Num4": {
+    "text": [
+      "4"
+    ],
+    "texture": "Print_66.png"
+  },
+  "AuxConsole.Band4": {
+    "text": [
+      "방송4"
+    ],
+    "texture": "Print_67.png"
+  },
+  "AuxConsole.Num5": {
+    "text": [
+      "5"
+    ],
+    "texture": "Print_68.png"
+  },
+  "AuxConsole.Band5": {
+    "text": [
+      "방송5"
+    ],
+    "texture": "Print_69.png"
+  },
+  "AuxConsole.Num6": {
+    "text": [
+      "6"
+    ],
+    "texture": "Print_70.png"
+  },
+  "AuxConsole.Band6": {
+    "text": [
+      "방송6"
+    ],
+    "texture": "Print_71.png"
+  },
+  "AuxConsole.Num7": {
+    "text": [
+      "◀"
+    ],
+    "texture": "Print_72.png"
+  },
+  "AuxConsole.Band7": {
+    "text": [
+      "직접"
+    ],
+    "texture": "Print_73.png"
+  },
+  "AuxConsole.Text": {
+    "text": [
+      "앞으로"
+    ],
+    "texture": "Print_74.png"
+  },
+  "AuxConsole.Text2": {
+    "text": [
+      "뒤로"
+    ],
+    "texture": "Print_75.png"
+  },
+  "AuxConsole.Text3": {
+    "text": [
+      "음량상승"
+    ],
+    "texture": "Print_76.png"
+  },
+  "AuxConsole.Text4": {
+    "text": [
+      "음량하향"
+    ],
+    "texture": "Print_77.png"
+  },
+  "AuxConsole.Text5": {
+    "text": [
+      "시작/취소"
+    ],
+    "texture": "Print_78.png"
+  },
+  "AuxConsole.Text6": {
+    "text": [
+      "입력"
+    ],
+    "texture": "Print_79.png"
+  },
+  "PowerHandle.Notch": {
+    "text": [
+      "4"
+    ],
+    "texture": "Print_80.png"
+  },
+  "PowerHandle.Notch2": {
+    "text": [
+      "3"
+    ],
+    "texture": "Print_81.png"
+  },
+  "PowerHandle.Notch3": {
+    "text": [
+      "2"
+    ],
+    "texture": "Print_82.png"
+  },
+  "PowerHandle.Notch4": {
+    "text": [
+      "1"
+    ],
+    "texture": "Print_83.png"
+  },
+  "PowerHandle.Notch5": {
+    "text": [
+      "0"
+    ],
+    "texture": "Print_84.png"
+  },
+  "Switches.Button.Label": {
+    "text": [
+      "PanDS",
+      "팬터하강"
+    ],
+    "texture": "Print_85.png"
+  },
+  "Switches.Button2.Label": {
+    "text": [
+      "PanUS",
+      "팬터상승"
+    ],
+    "texture": "Print_86.png"
+  },
+  "Switches.Button3.Label": {
+    "text": [
+      "MCBCS",
+      "주차단기투입"
+    ],
+    "texture": "Print_87.png"
+  },
+  "Switches.Button4.Label": {
+    "text": [
+      "MCBOS",
+      "주차단기차단"
+    ],
+    "texture": "Print_88.png"
+  },
+  "Switches.Receiver.Mark": {
+    "text": [
+      "ROOM"
+    ],
+    "texture": "Print_89.png"
+  },
+  "Switches.Receiver.Mark2": {
+    "text": [
+      "PL"
+    ],
+    "texture": "Print_90.png"
+  },
+  "Switches.Receiver.Mark3": {
+    "text": [
+      "BROAD"
+    ],
+    "texture": "Print_91.png"
+  },
+  "Switches.Receiver.Mark4": {
+    "text": [
+      "START"
+    ],
+    "texture": "Print_92.png"
+  },
+  "Switches.Rotary.Mark": {
+    "text": [
+      "ATS"
+    ],
+    "texture": "Print_93.png"
+  },
+  "Switches.Rotary.Mark2": {
+    "text": [
+      "ATC"
+    ],
+    "texture": "Print_94.png"
+  },
+  "Switches.Rotary.Name": {
+    "text": [
+      "ATCCgS"
+    ],
+    "texture": "Print_95.png"
+  },
+  "Switches.Rotary2.Mark": {
+    "text": [
+      "AC교류"
+    ],
+    "texture": "Print_96.png"
+  },
+  "Switches.Rotary2.Mark2": {
+    "text": [
+      "DC직류"
+    ],
+    "texture": "Print_97.png"
+  },
+  "Switches.Rotary2.Name": {
+    "text": [
+      "ADS",
+      "교직절환"
+    ],
+    "texture": "Print_98.png"
+  },
+  "Switches.Buzzer.Tag": {
+    "text": [
+      "HLDS",
+      "전조등"
+    ],
+    "texture": "Print_99.png"
+  },
+  "Switches.Buzzer.Label": {
+    "text": [
+      "BzS",
+      "승무원연락부저"
+    ],
+    "texture": "Print_100.png"
+  },
+  "SideSelector.Label": {
+    "text": [
+      "주차"
+    ],
+    "texture": "Print_101.png"
+  },
+  "SideSelector.Label2": {
+    "text": [
+      "완해"
+    ],
+    "texture": "Print_102.png"
+  }
+}

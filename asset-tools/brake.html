@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>제동 핸들 회전 미리보기</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#101b29;color:#ecf4fa;font:16px system-ui;display:grid;place-items:center;min-height:100svh}main{width:min(544px,94vw);padding:18px 0}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:23px}output{color:#65e1d2;font:600 21px monospace}img{width:100%;border-radius:18px;display:block}input{width:100%;accent-color:#5be3d3;height:36px;cursor:pointer;margin:10px 0}button{border:0;border-radius:10px;background:#263951;color:white;font:inherit;flex:1;padding:12px;cursor:pointer}#play{background:#61e4d3;color:#10202c;font-weight:bold}p{font-size:14px;color:#b7c9d9;line-height:1.6}</style>
+<main><header><h1>제동 핸들 회전</h1><output id="angle"></output></header><img id="view" alt="제동 핸들의 회전 위치"><input id="slider" aria-label="핸들 회전 각도" type="range" min="0" max="90" value="0"><div style="display:flex;justify-content:space-between;font-size:clamp(11px,3.4vw,15px);margin:0 0 18px;color:#a9bdcf"><span>10시</span><span>9시</span><span>8시</span><span>7시</span><span>6시</span><span>5시</span><span>4시</span><span>3시</span><span>2시</span><span>1시</span></div><footer><button id="play">일시 정지</button><button id="reset">10시로 복귀</button></footer><p>슬라이더를 움직이면 원하는 위치에서 멈춥니다.<br>10시에서 6시를 지나 1시까지 반시계 방향으로 270° 회전합니다.</p></main>
+<script>
+const frames=FRAMES_HERE.map(x=>{const img=new Image();img.src='data:image/webp;base64,'+x;return img});
+let phase=0,run=true,prev=performance.now();
+const el=id=>document.getElementById(id);
+function show(i){el('view').src=frames[i].src;el('slider').value=i;el('angle').textContent=Math.floor((100-i)/10)+'시 '+(i%10?6*((100-i)%10)+'분 ':'')+'· '+i*3+'°'}
+function toggle(on){run=on;el('play').textContent=on?'일시 정지':'재생'}
+function set(i){toggle(false);phase=Math.acos(1-i/45);show(i)}
+el('slider').oninput=e=>set(+e.target.value);el('reset').onclick=()=>set(0);el('play').onclick=()=>toggle(!run);
+function loop(now){if(run){phase+=(now-prev)*Math.PI/4500;let i=Math.round(45-45*Math.cos(phase));if(i!=el('slider').value)show(i)}prev=now;requestAnimationFrame(loop)}
+show(0);requestAnimationFrame(loop)
+</script></html>
+
+
