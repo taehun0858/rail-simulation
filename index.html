@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Rail Simulator</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Pretendard", "Malgun Gothic", sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid #475569;
+            border-radius: 30px;
+            color: #94a3b8;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 52px);
+            letter-spacing: 3px;
+            margin: 20px 0 10px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 18px;
+            padding: 28px;
+            text-decoration: none;
+            color: white;
+            transition: 0.25s;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .card:hover,
+        .card:focus-visible {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+            background: #27364b;
+            box-shadow: 0 10px 30px #00000030;
+        }
+
+        .card:active {
+            transform: scale(0.98);
+        }
+
+        .icon {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .number {
+            font-size: 12px;
+            color: #38bdf8;
+            letter-spacing: 2px;
+        }
+
+        .card h2 {
+            font-size: 23px;
+            margin: 12px 0;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            margin-top: auto;
+            background: #0284c7;
+            border-radius: 10px;
+            padding: 14px;
+            text-align: center;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #64748b;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            body {
+                align-items: flex-start;
+                padding: 30px 18px;
+            }
+
+            header {
+                margin-bottom: 28px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+            .icon {
+                font-size: 32px;
+                margin-bottom: 10px;
+            }
+
+            .card h2 {
+                font-size: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <span class="badge">RAILWAY SIMULATION SYSTEM</span>
+
+            <h1>RAIL SIMULATOR</h1>
+
+            <div class="subtitle">
+                철도 운전 시뮬레이션 시스템<br>
+                실행할 훈련 모드를 선택해 주세요.
+            </div>
+        </header>
+
+        <section class="menu">
+
+            <a href="./rail-preparation.html" class="card">
+                <div class="icon">📋</div>
+                <span class="number">MODE 01</span>
+                <h2>운전 준비</h2>
+                <p>
+                    철도 운전 준비 시뮬레이션
+                </p>
+                <div class="button">실행하기 →</div>
+            </a>
+
+            <a href="./rail-training-classic.html" class="card">
+                <div class="icon">🚆</div>
+                <span class="number">MODE 02</span>
+                <h2>클래식 시뮬레이터</h2>
+                <p>
+                    클래식 버전 철도 운전 시뮬레이션
+                </p>
+                <div class="button">실행하기 →</div>
+            </a>
+
+            <a href="./rail-training.html" class="card">
+                <div class="icon">🚄</div>
+                <span class="number">MODE 03</span>
+                <h2>운전 시뮬레이터</h2>
+                <p>
+                    철도 운전 시뮬레이션
+                </p>
+                <div class="button">실행하기 →</div>
+            </a>
+
+        </section>
+
+        <footer>
+            RAIL SIMULATION PROJECT<br>
+            PC & MOBILE WEB PLATFORM
+        </footer>
+
+    </main>
+
+</body>
+</html>
